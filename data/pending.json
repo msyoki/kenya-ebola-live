@@ -1,27 +1,5 @@
 [
  {
-  "id": "e66e90f801",
-  "title": "\"No new case\": Kenya discharges last Ebola patient, targets Ebola-free status - Tuko News",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTdYZF9SNUtXUHBqWE5ZNUo5Zzh4ZExUOTBFX1J1OUNyVGN3VW5sd0tGRzE4WWdUZTVxVzJZMkJDcmp4OTFaazVOOFZkUmM2bk1LbFliLVYyRUVHSE9jRVR2REdOd2RDd1RrMldSVVRKT0dPYkZqRDdoOXRXN1M2T19Wa0JUS2x3U3I4OTZuWDR4RTFyNmVNY1Z2MDJCY3VIM1VMU2NaSFZELUd2QmlrQ0tuWEd4UQ?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 11:02:15 GMT",
-  "found": "2026-11-11T16:44:09+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "74072e09c2",
-  "title": "Kenya Begins 42-Day Countdown to Ebola-Free Status After All Patients Discharged - Nairobi Wire -",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1hsR2RlS0xGajY0dnRnWnZ1UHNIdjR4VTVxTWQ3Z09XQVdOLVhMc0lzMTl6MXZKX1pxaHR0RUgtcnNNU0lsT0ZyM3ZQUHU0ZGZzYnhfSUpVRGg2X1NwSUlURS1yTUp4bUNwbEMtemktUlRwd091RUE1R2xkWTRzX3IxTkZtR3FJ?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 11:07:58 GMT",
-  "found": "2026-11-11T16:44:09+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "dcc17378df",
   "title": "Kenya begins 42-day countdown to Ebola-free status as last patient is discharged - Radio47 - Hapa Ndipo",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVF9Dem51ejZFczZtM2NWeUQtVVF3NXp4YzRYQTFJV041dEliYkdBS2RhSG5tMG4xNE8zMmlhMW15cTVHakllUkEzQW04Z3JHT0gxZmNqSTFnWHhLZHl4dnNwREhVczFiMUNqT2FhRmJqWVowSlNiajJqS0M4ekJUWkU3RVBPWjdaZ3FSQlNXdWlwTUVudEN5NFlEUTJwZDBNS3NsU001YUxhb1FPOEl5bC10REV3Zw?oc=5",
@@ -2196,6 +2174,28 @@
   "tier": "media",
   "published": "Thu, 26 Nov 2026 12:57:21 GMT",
   "found": "2026-11-28T12:32:39+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "f6060510e3",
+  "title": "Kenya breached constitution by allowing US-backed Ebola quarantine site - The Citizen",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTXBjQzJHMGJ5c1UzbG9QTE9XNXFMQy05dXEwdDJfa19nTGJoaWdDX1ItSmFzZGEzZVpYemhLN2s0cVVfY2FiOFV2UHBucHc2RExmdkdGTjRCU0xMQ2NhRHZaTmhlQUJ6Wm9aTU1FZjhnanhSRWlEWjNZVnk3LXlFMjQ4TXc1Wmh4V1ozX3VhN1RYTTAwSXoyOEN2aUhEanMtRVJVNlpycF94UHd0WWpVbUlvVDRlZmJkcFFLQWdTY19DclFZcWIzNw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Fri, 27 Nov 2026 09:07:53 GMT",
+  "found": "2026-11-28T20:38:58+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "b642f2cef7",
+  "title": "US-backed Ebola quarantine center violated constitution, Kenyan court rules - KOB 4",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUhiTHRTZUx5V0poeGlrS1pzVXNKY254V3M0cEdmZi0ySkNoZGQwWUNBZHNvbG10dTBManRGQ2RpaHJDT2luR1c4SXpVOUlSaFhwdmpidjA1SmU3TV9XdEdVOVA0MXZGUWxCb1pXRlJXSm4zeVJJajhOVEVxR2RxSXNqc3JyVlpIM01fT3dnaVZJY1ZmeDVWZGMtOXFpRzluVWNvSk1PTDhINFU?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 26 Nov 2026 21:23:41 GMT",
+  "found": "2026-11-28T20:38:58+00:00",
   "kenya": true,
   "auto_skip": ""
  }
