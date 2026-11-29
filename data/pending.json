@@ -1,16 +1,5 @@
 [
  {
-  "id": "dcc17378df",
-  "title": "Kenya begins 42-day countdown to Ebola-free status as last patient is discharged - Radio47 - Hapa Ndipo",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVF9Dem51ejZFczZtM2NWeUQtVVF3NXp4YzRYQTFJV041dEliYkdBS2RhSG5tMG4xNE8zMmlhMW15cTVHakllUkEzQW04Z3JHT0gxZmNqSTFnWHhLZHl4dnNwREhVczFiMUNqT2FhRmJqWVowSlNiajJqS0M4ekJUWkU3RVBPWjdaZ3FSQlNXdWlwTUVudEN5NFlEUTJwZDBNS3NsU001YUxhb1FPOEl5bC10REV3Zw?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 10:09:55 GMT",
-  "found": "2026-11-11T16:44:09+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "99abb6754f",
   "title": "Kenya becomes Ebola-free after MoH announces recovery of all patients - Uzalendo News",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWXBPNVU4RWxfV0YwTnktVEhHZGlDT2NNNjRoZVprWEZsQzNRMnNBeTBQZ0dYVFk3NDFRUHF2VElCWHFlRTBVQ2xnQ3FJTFJESXlac0NLdVVjRGhxZlpQODR6REhiOU5rRmRkMzRZZjhkN2ViSjFkdW5jUXFycGd5UkwyeHI5TDh5cnB4b21Zamh0dHFTYVowWkV4c1k?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Thu, 26 Nov 2026 21:23:41 GMT",
   "found": "2026-11-28T20:38:58+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "ef466af69e",
+  "title": "US-backed Ebola quarantine center violated constitution, Kenyan court rules - NewsNation",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzdCNDBOQ1BGc29oTjhnWFVlc25CZWJZMm9kN1ZBMkpvUnlhcHYyd3MwajY4a0ppZkJJX0FNOWlEMGozZWYxRmU0dEZoSWphZ3FDRG5naFB3RmV4eUQtNTVJUjZaeU5OZjB2eWkwTnFteUdfM05UcXgtMW9UYjMtLWJjQUZnc1UwM0JqSVNmOFFmNW9pYWp4YVlsNzdBd3JHMWIxRVUtNzNlQlNtaFMwZ3A0bzF3bk5XU2RsZEVSNERaSW56dHJfWXZmVGvSAdIBQVVfeXFMT05YTjMtUXpoWHc5YlZNWHdNSDlkVDYzR2xscHZhNXFmZ3RUZzNYVXVVblNFeFJCbS00c1RWSzJfeDh1T2FPYWtkbkE5WmNtSVNiaDRJUzZjS3RFdEdiSlpCdmdlWndDUkdZRVpreC1PUTh3MXdoMVJtcmxXeGFsY1hXam1mcTl4X3J2M3dnTzNLQXR5VGw1RWdVTndIdFpLTDAzc0xaeHk3WjhDZDhFN190OTdOaDRlMjIzR1F5cDZfVkNRdmFWdzNRbXdxRnFhOUp3?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sat, 28 Nov 2026 05:18:04 GMT",
+  "found": "2026-11-29T01:44:24+00:00",
   "kenya": true,
   "auto_skip": ""
  }
