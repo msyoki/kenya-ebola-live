@@ -1,16 +1,5 @@
 [
  {
-  "id": "9eeb72c97a",
-  "title": "Kenyans Count Down to Ebola Outbreak’s End - God's World News",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWUpiTWFvZkRpR0ZUWHI2NXVjeWxsbDdaY09aa2N2cmV5M3daXzVpSE9mNjFURVp4R3lCanlvaE5KTE5sWWxBTXdQdmdabjBNdDBvd0d1c28xWjhHLTVHR3hFa1NlamNIWklJSC12MTlkcVZreWxHZ3pmRDF6RGpRSHBn?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 17:30:00 GMT",
-  "found": "2026-11-11T23:12:09+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "94c9390905",
   "title": "Kenya Discharges Last Ebola Patient - Channels Television",
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51bmR3U04xbXNsMGt5dkNhZU9vMmJKVHpaUVExT2xLQ2tYUFhwTktRanl6ZkpnTmw3VG5HNEFtcExWM25RTENRaG55aGlJU0V4Z05uUmtVWXhxWlEyWlpWbU5yYWxoZzVrNmJOVDAtWXZId1dJb2VDN2I3MkV0RWs?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Mon, 30 Nov 2026 17:51:34 GMT",
   "found": "2026-12-01T11:19:07+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "0b29299afb",
+  "title": "Find, isolate, watch: The simple rule that contained Ebola in Kenya - K24 Digital",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSThvT0s1bTduOEdfN3V4WGRnN3U2cTd0Ujg1SzZsOUcwQXk1bXhzd0lGRzRucnBJSzZGc0w0WTBtNmdGaW1McGNqcGxXMENFeE1WU3J5V3ZXS2QwWndqR0hfU2VFM05vb013LWk5QUlOLWFGejh4QXpGSGRWOHdWcGg4R2xFSnZGLW5CTVNEcjh3R1EtcHFXbGpJeTR6VHVtWXVxXzBrNDQ0dGVER1AwS2JHdw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Wed, 02 Dec 2026 00:02:35 GMT",
+  "found": "2026-12-02T09:12:31+00:00",
   "kenya": true,
   "auto_skip": ""
  }
