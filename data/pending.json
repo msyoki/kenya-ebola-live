@@ -1,16 +1,5 @@
 [
  {
-  "id": "f319f84380",
-  "title": "Kenya definitively discards the plan to host Ebola quarantine centers for American travelers - Demócrata",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZHg1Qy1sTVJYRjd2elo1Z21Cd2p0eE44QktrM3ZQS0gxWlltU3F1MEdiWmlHbDd6dkQxZ1dDLXJCbkUwSXBjUW52aE10dnRYS2FCWDlNeTNZWUN5X0Yzajl3TXRnVWFHc0xxVU9iNnB4dm1TSWNaVERSR2R4MVZHMzF6YnQ3eURaZEdnZlNPV2c0NFpFV1Z1ZnRPUGRQNTVaLTZzWGRtQWxZM0c4ZUlsX09jSzhHQ3FnSjNQeEpoVHdtaGJ6TVFubTIyUkZVQ3I50gHWAUFVX3lxTE9zczMxRHNDMGs0akVPUFR3V21sc3NYb0Z4M0ZRdHRRUHNWYmNIX3lGb0w0TlF2ZVlDeklvdndJeW5iZGw5Z3FoTlgwM1M2X3NqQWsxaVJpNi1xVm5MaUpPQ0kzVW1Ydkk1VXp2VkZhbHBheUhId3MwclN1MVpON0cxM3cxM3B6UU5zbnRrUHBqSHNSUzdxQTBiN3k1ZmxfUjltM2FLYWdnZVppbGgyWFJLSnVEWUlKLVhmU2dTeThqSF9ocTZiYlpaNTBIWWdzMHRZeEg4MGc?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 17:38:39 GMT",
-  "found": "2026-11-11T23:12:09+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "824c06220a",
   "title": "Kenya discharges last Ebola patient, beginning countdown to Ebola-free declaration - WRIC ABC 8News",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaEwxUjZTaldVMGhuMVNKejZTdHFVRENYaXBMRV9ZVnFkQ1BXeF9qQWdiOWgzTE5JcGFrSlhKMlNDZ0pHU0tyVjhQWGE0QnRITTJUMDJMaTJSVzc0RWI4Q2xtQUFPelh1ZW5xamNtZ2otb3JsVlpFM1E0UUVUNjBCcDRCcmdDOEQ2MGpEeVVFdl9FcmpXdlB4ZGk5c2N6enZPeXlfUHJmYWctRVNKSnlTcGNXVWNTVGRo0gG4AUFVX3lxTE1oTDFSNlNqV1UwaG4xU0p6NlN0cVVEQ1hpcExFX1lWcWRDUFd4X2pBZ2I5aDNMTklwYWtKWEoyU0NnSkdTS3JWOFBYYTRCdEhNMlQwMkxpMlJXNzRFYjhDbG1BQU96WHVlbnFqY21nai1vcmxWWkUzUTRRRVQ2MEJwNEJyZ0M4RDYwakR5VUV2X0Vyald2UHhkaTlzY3p6dk95eV9QcmZhZy1FU0pKeVNwY1dVY1NUZGg?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Fri, 04 Dec 2026 08:40:44 GMT",
   "found": "2026-12-04T16:13:21+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "1d3b5357ee",
+  "title": "Ebola outbreak: Kenya discharges more patients after recovery - TRT Afrika",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdG9EOV9nQ1NwWmlMbTFHSzZCcTU2UkdZYXdNNkEydEh5Q3RreGV2LTdCeE1qTUVFdWE2WGYwcmNHbTMzeUJZcVdyN2hnaXVCcTd2RGdfcFE5dw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Fri, 04 Dec 2026 12:32:55 GMT",
+  "found": "2026-12-04T23:23:11+00:00",
   "kenya": true,
   "auto_skip": ""
  }
