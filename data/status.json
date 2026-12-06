@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T21:37:39+00:00",
+ "checked": "2026-12-06T02:51:06+00:00",
  "pending": 200,
  "sources": [
   {
@@ -23,9 +23,10 @@
   },
   {
    "name": "News search: Ebola Kenya",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "auto": 0
+   "auto": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ]
 }
