@@ -1,16 +1,5 @@
 [
  {
-  "id": "e1c46d6720",
-  "title": "WHO chief Tedros commends Kenya for containing Ebola outbreak - People Daily",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSHV4dXoxQlZjTTh5alFrVzBYaUViWlljSmFtX1U5Q1ZXd0tjQWFmMjYyMElZbkVwYy1YMTRGdG1YLUh5V3E4U1Q2cFpsclozN0FZdGdtMDJpa19aTlNIZWlOSnJYdjVSX3VZbXUteWVLT0ROZk0wdm9VUVlqQm95VlI1WkthQlU0S3l5RlR1Q0Z2RHEtZDJHV3J3?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 23:06:14 GMT",
-  "found": "2026-11-11T23:12:09+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "a7aced284f",
   "title": "Kenya discharges last patient, begins 42-day countdown to Ebola-Free status - PM News Nigeria",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjNHX0xIQ1VkV1lhSzJzdG10NzlfSkVhZ2h1Y2RyV1NSUE01WFIwTUY2Zm1LU01COVFYbElweHJ4cnpyNWxic2JaUFV3ZVJKcmRLeDF6Vm1NQ1c3LVBxWjRLb1lKUTBQQm85QlhISVJwbDQ5aWEtY2E2QVJlb2wxZ3J4cFQ3Y2RKWmlkTFlKeXA5NW4xZXFKTEw5ZWxuTW01VjNLMkd3QmpZNGlLT2lCREJR?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Sat, 05 Dec 2026 18:08:12 GMT",
   "found": "2026-12-06T11:05:14+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "fb0d273c55",
+  "title": "Ghana to monitor travellers for 21 days amid Ebola cases in Kenya, Nigeria - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUTlNT3ZkZXpUT1o2VTlRemJVMVFPWGRpRjVwM2NNblBPS3p3SlJHZ2RkMTFqeml1eEVicXlBVTByaGVqUFhPQXpFcG82blY0VDdJNHJSRGhzVHBiaHFPRU5RNV9HR0pOTVNsUmhkbjJOSXptakgxdW42YjNUay1tWTNBcmVBSHF5TlY5SExidmNMMWpBZ1l1RnY2V3NFXzZkQlFHckY1UnhtRGNRejdTTW1ld2tJbzJjczQ5QlNMd24wOTFzUTg2ZmxEalZEOUdVRm5Ib3VoMA?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sun, 06 Dec 2026 06:49:16 GMT",
+  "found": "2026-12-06T19:25:26+00:00",
   "kenya": true,
   "auto_skip": ""
  }
