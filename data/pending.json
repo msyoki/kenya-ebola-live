@@ -1,16 +1,5 @@
 [
  {
-  "id": "a7aced284f",
-  "title": "Kenya discharges last patient, begins 42-day countdown to Ebola-Free status - PM News Nigeria",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjNHX0xIQ1VkV1lhSzJzdG10NzlfSkVhZ2h1Y2RyV1NSUE01WFIwTUY2Zm1LU01COVFYbElweHJ4cnpyNWxic2JaUFV3ZVJKcmRLeDF6Vm1NQ1c3LVBxWjRLb1lKUTBQQm85QlhISVJwbDQ5aWEtY2E2QVJlb2wxZ3J4cFQ3Y2RKWmlkTFlKeXA5NW4xZXFKTEw5ZWxuTW01VjNLMkd3QmpZNGlLT2lCREJR?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 18:06:04 GMT",
-  "found": "2026-11-11T23:12:09+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "391b67a7fe",
   "title": "Blow to Trump as Kenya rules out hosting Ebola quarantine for foreign nationals - The Mt Kenya Times",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEZJTDZoV280VEdCd3ZFdC02NVlkUW9YTVVHN1dRd2o1LUw0WUNiV2drWXo5dll1N3BtZ3otYWpSM3hBVl9UOE9CdEtMamRIaklLUlZhXzl6czJST0FNY2lrc21hSEJJajVaWFZBNFFobnVaYUgwM3c1MWpiZVRHalo0aHBXQXJULVpHM2RzNmRPa0dERDBNaktlQ1lBOUNUNHlRcGd4WUFfODAxaDFN?oc=5",
@@ -2197,6 +2186,17 @@
   "published": "Sun, 06 Dec 2026 06:49:16 GMT",
   "found": "2026-12-06T19:25:26+00:00",
   "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "605e77f691",
+  "title": "Nigeria Declared Ebola-Free: A Victory for Preparedness and Continental Solidarity 7 December 2026 | Press Releases",
+  "url": "https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/",
+  "source": "Africa CDC",
+  "tier": "gov",
+  "published": "",
+  "found": "2026-12-07T23:54:47+00:00",
+  "kenya": false,
   "auto_skip": ""
  }
 ]
