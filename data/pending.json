@@ -1,60 +1,5 @@
 [
  {
-  "id": "16f2d33a16",
-  "title": "CS Duale, UNICEF Review Kenya’s Ebola Response and Strengthen Health Emergency Preparedness",
-  "url": "https://www.health.go.ke/cs-duale-unicef-review-kenyas-ebola-response-and-strengthen-health-emergency-preparedness",
-  "source": "Kenya Ministry of Health",
-  "tier": "gov",
-  "published": "",
-  "found": "2026-11-12T03:56:43+00:00",
-  "kenya": true,
-  "auto_skip": "no clear confirmed-case sentence naming exactly one Kenyan county"
- },
- {
-  "id": "cb19598ef5",
-  "title": "Bundibugyo Virus Disease (BVD) – Ebola Outbreak",
-  "url": "https://africacdc.org/bundibugyo-virus-disease-bvd-ebola-outbreak/",
-  "source": "Africa CDC",
-  "tier": "gov",
-  "published": "",
-  "found": "2026-11-12T03:56:43+00:00",
-  "kenya": false,
-  "auto_skip": ""
- },
- {
-  "id": "40a4ab999c",
-  "title": "Africa CDC solidaire du Kenya, appelle à la levée des restrictions de voyage injustifiées liées à Ebola. 3 November 2026 | Press Releases",
-  "url": "https://africacdc.org/news-item/africa-cdc-solidaire-du-kenya-appelle-a-la-levee-des-restrictions-de-voyage-injustifiees-liees-a-ebola/",
-  "source": "Africa CDC",
-  "tier": "gov",
-  "published": "",
-  "found": "2026-11-12T03:56:43+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "c7c079132a",
-  "title": "Africa CDC Stands with Kenya, Calls for Lifting of Unjustified Ebola Travel Restrictions 3 November 2026 | Press Releases",
-  "url": "https://africacdc.org/news-item/africa-cdc-stands-with-kenya-calls-for-lifting-of-unjustified-ebola-travel-restrictions/",
-  "source": "Africa CDC",
-  "tier": "gov",
-  "published": "",
-  "found": "2026-11-12T03:56:43+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "03d3e29fe4",
-  "title": "NAIROBI / KENYA EBOLA RELEASE - UN Media",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82YTgxRTVHdVZPd1RpLUhhajVPNVBsbHVRSGM2dXRONDI5Ump6SVBDYWZ2djdSSDlBekVYMUp5Tkd4RUpiT1ZFYW9oWWdTM1Z5YnhaTmxrMGtVbkZMYVBFQQ?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 12:00:00 GMT",
-  "found": "2026-11-12T03:56:43+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "c33b207e95",
   "title": "Kenya discharges last Ebola patient as all 7 victims recover - Citizen Digital",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXM1Skstc01mUjJ1N2pBUTR3V1pLcDQ1T3FuYU5WUGZYb0hmNzAyclZ4bUxLd0Y2RVFRa0N1WVZYYTZFYko2MzNZUkJZQUZoTWJFUHJuLXl3U01pTUNZOTg2akt3Vk5BZFowb1FTRmx2SHNNSjhRd0ZLQkJoREtGT3J1SEY0dFpBdHBOUDkxM25MOUlEcUp5cEhkaVFhSGVXWXc?oc=5",
@@ -2196,6 +2141,61 @@
   "tier": "media",
   "published": "Mon, 07 Dec 2026 16:33:08 GMT",
   "found": "2026-12-08T08:54:32+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "7a94926fd1",
+  "title": "Kenya to establish cost of Ebola response after expensive quarantine exercise - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnJzSncyeHFTaTFpUUJmTDFac2Q3NUwxdFZpU2gwN1ZyNjlFU3doUjVwRVhmbHd1UEtNYS1XVFhOTVNsZVp0NjJpal9VemhHcFpjNU1hQlJTMlM1SzNDbjVBbXh5ODZFTWlmT1dza2IwSG00c0ktenlUajVncVNnYThnckNhZms5VVFKQVd2RDZNU0VmN0std1lsRjZPYkc4UjRqS0txbkJsS2RTNkd5Y3ZqX20yUVpld29BN2ZqeEpndGJhQ2FMeVptS193a2NWT21mMkhkeWNubmlKMlJ5dUxhb2I3Smc?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Tue, 08 Dec 2026 06:04:10 GMT",
+  "found": "2026-12-08T20:59:32+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "34384d4ed9",
+  "title": "Kenya the guinea pig? Ebola offer and other deals evoke queries - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalBDWF9LX1dBbzhRMW5pM3VNd01XaVBJQzdWcldGano5MEoyeGpOWmFramcyclFOR2ctNG1Vc2htcXBFZlEwd3l0OFhIMERSeUJXemdJRFNvRlotNTlMeEtHaGliM2tNYUU4cUNldjFTeUJCV1doU0VOY3NXQnJKelYwYkNXRnBQbWRIVDFQcFM1WDB3TzVfVG9R?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Tue, 08 Dec 2026 00:44:12 GMT",
+  "found": "2026-12-08T20:59:32+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "01bd9d1ed9",
+  "title": "Sixth Ebola patient in Kenya discharged, one still under treatment - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOemgtYlY5cG5uS2pLQlVyLXdMdVhXeEkyYmdSTVZpMVF0Z1JGT2pESGtLbVBJNWtxbGZUWmcwS3lKNG5XY21GbHdveUJCVENuRTlEekI5V09FN2VPWUZIOVZ5RU54enpYTmdnNjE0RHBOczFsRWtkYVhXbU54Z284US0wUk1fZFV2cGJvb2VVb1JNMkF3SHB1NFZXalBzNGlqUVI3d05FanliQ095VUZGVzFieTl1cGpLeGVDY1JpdVYzb2R4WWFDS3E0S3R2MGJLQjhxeUlNUHlYN3k2MUo1ZTJvbw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Mon, 07 Dec 2026 21:36:34 GMT",
+  "found": "2026-12-08T20:59:32+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "c81f83aee2",
+  "title": "Ebola's deadly journey: From 1976 outbreaks to Kenya's first case - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTkpDUm1KRHdjSmVCU3F2ZVFfUHVpT190TFBpZER0dTJrdzFhX05GbUl3aW51M1psVVY4ZUw4VHhNTjlmOHpPdnBKc29xeE4wWUp1US1KUmlLcnNyRFRyTXJRLTczY2ZIaFdUMjVHWDFJN256WW9jTlRWMTJFcjRkanVGN0RvOGNvRWNzTEpsYzVFd0NfdGFmbEdzRXV5cEFhd3cwelIxUFZuQVE2WXZfQ3dmSTVKam41bHJQaEdYVTd0TGZNV1Bnb0VhQTlwdw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Mon, 07 Dec 2026 21:00:00 GMT",
+  "found": "2026-12-08T20:59:32+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "33d47cda24",
+  "title": "Panic in Eldoret as suspected Ebola case is quarantined - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUURhWlJxZG1yVWhUazU1ZEhGRTdZbHpQZzZRMWZIUnhxcVUwNmpac0ZaQWNMc3d6TzZrRmZhZ3EzcGNMaXd6N1FQV1FuYkt0SDA0QlRfdjUtTzA0U3FZZlAyVFBLVUVsQ194YnlRQ1d6Rkw4cVdXbndyejhNSUxoS0c3Zzk4ejRNaFZjYlk1aUVnV0VyU3ZXd3ZaYTVockpTMnR6cXdqbDNzYXdGb3J3REdsdWtKTnZzVTJVY3MtWkVhdw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Mon, 07 Dec 2026 21:56:32 GMT",
+  "found": "2026-12-08T20:59:32+00:00",
   "kenya": true,
   "auto_skip": ""
  }
