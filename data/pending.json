@@ -1,16 +1,5 @@
 [
  {
-  "id": "391b67a7fe",
-  "title": "Blow to Trump as Kenya rules out hosting Ebola quarantine for foreign nationals - The Mt Kenya Times",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEZJTDZoV280VEdCd3ZFdC02NVlkUW9YTVVHN1dRd2o1LUw0WUNiV2drWXo5dll1N3BtZ3otYWpSM3hBVl9UOE9CdEtMamRIaklLUlZhXzl6czJST0FNY2lrc21hSEJJajVaWFZBNFFobnVaYUgwM3c1MWpiZVRHalo0aHBXQXJULVpHM2RzNmRPa0dERDBNaktlQ1lBOUNUNHlRcGd4WUFfODAxaDFN?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 22:25:55 GMT",
-  "found": "2026-11-11T23:12:09+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "16f2d33a16",
   "title": "CS Duale, UNICEF Review Kenya’s Ebola Response and Strengthen Health Emergency Preparedness",
   "url": "https://www.health.go.ke/cs-duale-unicef-review-kenyas-ebola-response-and-strengthen-health-emergency-preparedness",
@@ -2197,6 +2186,17 @@
   "published": "",
   "found": "2026-12-07T23:54:47+00:00",
   "kenya": false,
+  "auto_skip": ""
+ },
+ {
+  "id": "6839b6311f",
+  "title": "Ebola Bundibugyo virus disease outbreak: Democratic Republic of the Congo | Kenya | Nigeria Weekly External Situation Report 29, Data as of 29 November 2026 - ReliefWeb",
+  "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbGtIWjNOZnJ4YjdDcDBWcVN0OTdTN2dDRzgwUTZINkJqUU1UZTFBNWV0dkdQdF9McTFqOVc4TkF6Y04xVVdoZjJQZEV6RlRoMXlDZlI3UVNMLXJwenoyY2hLQ18zckl5RVVZQXM1eWZnclBZNXFQM19UYjEtUlBxWWNhRGFqLWVSR1dLQlJwSS1EVTBBbmdsSlgwOEk3blJ2UjNVZWVMcER0cng4OWROcUlESlVIUFk0UjZyNVFiSlMtdXltNWl5UHJqMERteEZPU1RoUXN1ZGtfVnJYQ0JnR3JJSzVGbGpuVEhydXo1R0tzdS1YZ0M2VDRxOGNqV2QwQXQwSzZSWDZzWUxhRXJMZTJSTHptdHFZMGdRMA?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Mon, 07 Dec 2026 16:33:08 GMT",
+  "found": "2026-12-08T08:54:32+00:00",
+  "kenya": true,
   "auto_skip": ""
  }
 ]
