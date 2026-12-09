@@ -1,16 +1,5 @@
 [
  {
-  "id": "de285c180c",
-  "title": "Kenya discharges last Ebola patient, awaits outbreak-free declaration - Qazinform",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTkoxQ0EyTWUzYkVqcUdXWVl1WlNITmJZWC0xWmowQTRrQ2FTWUM2M3UxR3A0ZHM2TERtNzFxM3NFTWxnOHFTRzFVb0dsQ3MxQ3Y5Qkh3SlIxN25NWVNCSmtFbFJkelNNanhjRmFzdm1XVDdPWll4Qk90dUl4MnNISXIydkR6cjhsVmhJYVh5VG1hLTR2a0RKOFZxWlhOLWJ5SFFMbtIBpAFBVV95cUxNVTItX3ZlcDdMQ0UwdHNoSlhtaHhNMHExNGp4UmpoNGI3T1NrT1BweFZZNzA3QW1TOUdIeHU2dk5HaDNsNUI4UFBBeFlFNWkwRGJPb1l6UjJpSlBCbFVCSkI1ejN4NUNYRF9aQUxYbHJFWnZBTTNycF84WUpxeTNUOFhGLVdPQmVFcGlibHB2N2tVa0VMVjlYMlR0RHhxdU8wOFNmeA?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 02:15:00 GMT",
-  "found": "2026-11-12T03:56:43+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "24026d1f2a",
   "title": "Kenya discharges last Ebola patient, beginning countdown to Ebola-free declaration - Ottumwa Courier",
   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZHVuWXhWSmR5dUxLVzVWd0NIbDJkWGt4X1hLaWlJVzBNRXMtb0xBanVjbEt3djlTdTdMd2ZIVHhvYXFXX0NxZHM0ZGZsZUJtN1VhaGpkSUZtTE5JdlpmYWd4dG9QSUtWWW4ybXRqUGhBdjExRk9wc09XWXZCd0hrQVlNeVBIWXJYTTBqdHVGUW16X0Q0c3lXbkl0Vm02TzFmMlU2cmVLMGtVby1yNzF5VjU4ZDAtU2drSVZ4RlVLUHhCalRZd1Z0cHl4eG5zekxWWWpvUTN3MVB2MkxaZ0dCTENTcnM4QUQyOC1oQTV3bGE2MDVHd05LTFdGYi1ocmZQTGZQT1NwZnpqdWVnR3c?oc=5",
@@ -2197,6 +2186,17 @@
   "published": "",
   "found": "2026-12-09T05:20:12+00:00",
   "kenya": false,
+  "auto_skip": ""
+ },
+ {
+  "id": "c83b7dd9ba",
+  "title": "Sixth Ebola patient in Kenya discharged, one still under treatment - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcXhIWS11MGxHSTNBV3pQZE5OdmUzZUdhelFDYTVVS3dKenhpWmNTWWQzcl9YbEZmSG9RcDBKd3pDSmwwN253czY1LTEtOEE1YUFzclVWTUlFUnNPUm1Xd3lOaXNEM2o4MkU3TW9nYUd2UDFoN1F1TTFpa3A2Q09SMmpRa0U4bUNTSkJQVEt0b2p6QWp6U3VZMmlLcTJ4QUtnMGdLdVBOMlM0eHlTaFRVLXBqSV9nekhwQmtoVm9SMGszYjdkTEtUa3Vpcw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Wed, 09 Dec 2026 04:42:30 GMT",
+  "found": "2026-12-09T19:11:49+00:00",
+  "kenya": true,
   "auto_skip": ""
  }
 ]
