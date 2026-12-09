@@ -1,16 +1,5 @@
 [
  {
-  "id": "c33b207e95",
-  "title": "Kenya discharges last Ebola patient as all 7 victims recover - Citizen Digital",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXM1Skstc01mUjJ1N2pBUTR3V1pLcDQ1T3FuYU5WUGZYb0hmNzAyclZ4bUxLd0Y2RVFRa0N1WVZYYTZFYko2MzNZUkJZQUZoTWJFUHJuLXl3U01pTUNZOTg2akt3Vk5BZFowb1FTRmx2SHNNSjhRd0ZLQkJoREtGT3J1SEY0dFpBdHBOUDkxM25MOUlEcUp5cEhkaVFhSGVXWXc?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 00:49:37 GMT",
-  "found": "2026-11-12T03:56:43+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "de285c180c",
   "title": "Kenya discharges last Ebola patient, awaits outbreak-free declaration - Qazinform",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTkoxQ0EyTWUzYkVqcUdXWVl1WlNITmJZWC0xWmowQTRrQ2FTWUM2M3UxR3A0ZHM2TERtNzFxM3NFTWxnOHFTRzFVb0dsQ3MxQ3Y5Qkh3SlIxN25NWVNCSmtFbFJkelNNanhjRmFzdm1XVDdPWll4Qk90dUl4MnNISXIydkR6cjhsVmhJYVh5VG1hLTR2a0RKOFZxWlhOLWJ5SFFMbtIBpAFBVV95cUxNVTItX3ZlcDdMQ0UwdHNoSlhtaHhNMHExNGp4UmpoNGI3T1NrT1BweFZZNzA3QW1TOUdIeHU2dk5HaDNsNUI4UFBBeFlFNWkwRGJPb1l6UjJpSlBCbFVCSkI1ejN4NUNYRF9aQUxYbHJFWnZBTTNycF84WUpxeTNUOFhGLVdPQmVFcGlibHB2N2tVa0VMVjlYMlR0RHhxdU8wOFNmeA?oc=5",
@@ -2197,6 +2186,17 @@
   "published": "Mon, 07 Dec 2026 21:56:32 GMT",
   "found": "2026-12-08T20:59:32+00:00",
   "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "cb19598ef5",
+  "title": "Bundibugyo Virus Disease (BVD) – Ebola Outbreak",
+  "url": "https://africacdc.org/bundibugyo-virus-disease-bvd-ebola-outbreak/",
+  "source": "Africa CDC",
+  "tier": "gov",
+  "published": "",
+  "found": "2026-12-09T05:20:12+00:00",
+  "kenya": false,
   "auto_skip": ""
  }
 ]
