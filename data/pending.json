@@ -1,16 +1,5 @@
 [
  {
-  "id": "5ea33d430b",
-  "title": "Why December 23 marks a critical milestone in Kenya’s Ebola fight - The Star, Kenya",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbTNPbUFJVlNmcnkwVlFObFd4eExtdmJmQTlmVnhjVVhsUmJQWGI3V3hKcU1PcEthREVMODdhTnE3REpkRVdORGZ2Mmx0U0JXdEZuekJEdHhaTTlqc0Y0RXZuaElkRHpFRFdPbUlHVzJ0bFJXdjJ6MzdaeUI3TU5jNjZoNndtcFF5MDc2WE5kVUM0cEZCWEVqRlh4NlFqQQ?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 09:03:00 GMT",
-  "found": "2026-11-12T12:02:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "4e74e13921",
   "title": "Kenya Discharges Last Ebola Patient, Begins 42-Day Countdown - FTL Somalia",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYlJpTS1JQ3dQeGtlcTVEVFZoTlFMVk45ZVpleG1VYWw0NUVGdjc1UjR1Zlg4b3VCWDZUTEFBZWFBZFFSTndwRWVfdG5XM2g1QUp2Z1dJdFpDNXZPN3dWTXZHUzhuRWFEQV94TEhjQWxXMFp5XzFiSWlYS3VSb1dSRF91TG9jZF9iZVo4RHdfd28?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Fri, 11 Dec 2026 21:28:56 GMT",
   "found": "2026-12-12T08:53:05+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "fb7856f265",
+  "title": "Kenya puts 108 Ebola contacts in quarantine as surveillance intensifies - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcXZDU212eFptdGJ4TEpXNXkzUnc2MGhmTnlmRFQ1c0Y0WGZYSlFrZHBmSjh4TEJ6cEh5cmYyU1l1Wk5US25XQTlJOTdlSm5EZVZNQnJNcHN5OEdJZTRyQzBlalVRUm41d0dmM1JwTGw2Z3BvYzR0LTk2TlExa2daUVhhOUxydWlDaDJfMWJSYnNtNWhUaTJTb28tWktiMjJrQUxIaWlCUFkyRzdZUUJOcUczYnpzdHo5UmJmSU9heF9wWHczaGZVTURmS3V5TkxzZzY2UDRvYlowOWZmSW5j?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sat, 12 Dec 2026 10:46:36 GMT",
+  "found": "2026-12-13T00:42:55+00:00",
   "kenya": true,
   "auto_skip": ""
  }
