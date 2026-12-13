@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T00:42:55+00:00",
+ "checked": "2026-12-13T13:58:08+00:00",
  "pending": 200,
  "sources": [
   {
@@ -24,7 +24,7 @@
   {
    "name": "News search: Ebola Kenya",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "auto": 0
   }
  ]
