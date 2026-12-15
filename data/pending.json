@@ -1,27 +1,5 @@
 [
  {
-  "id": "5594bdbed0",
-  "title": "Health: Kenya to begin Ebola-free countdown as last patient - NewVision.co.ug",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNTBmX1QwNzhOMkZydjZuNWlPNy1OcHpmdjUxTm9EQkMyQ1ZlMzBmbnRyRG1CVll1SkJfbnJxNndXd3liUU9INVNFb1NBM1ZvWExHRUY4eHAwa2R0YjF5NUJCNElLVmNTalBUNDkxTkl2NEN4TG9fSXdTbWdlU3plYnhhcVBZdFdwUXJqUzlhc2U1UlB3Y1pya0YybWpKeV9Dc1hwWlBJOGtLQQ?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 00:00:05 GMT",
-  "found": "2026-11-12T12:02:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "324c6bf930",
-  "title": "Kenya Discharges Last Ebola Patient, Begins 42-Day Countdown - Voice of Nigeria",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUGJQeEQxVU1EcGVvQVpQLWdBcEhjVmxHYzQ2UzV1S1dsV3B1dHhTa1U0Szdqbkd1dVlyLW94QlF1S2J4QVVjRDNBSmZyd0JVSDljV3FERDBVWW1OLXRVRmdIaE83ZDRFM0hPbG5aUV9WOXdNeERubTVJdTU2UE5aQnc3dEEyQQ?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 10:29:35 GMT",
-  "found": "2026-11-12T12:02:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "36cbb59cf9",
   "title": "Kenya will not serve as a quarantine centre for other countries or issue Ebola-free certificates – Duale - The Eastleigh Voice",
   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZHd0YWZzdFE3SkFYeV9RVGpjd3FYNF81QXdnaWFmclczVER5VVY0ek9lWWkxLVM2TzJQWW90S2ZvMUJWRnZNTTVPa2N5YlNUS01tV1RXV3hpLUE0WW01YktjTHlFeXpSS3ZnbmxQWUJKZVMxNDFNZFJsSzdQX1Rub0w0eEMyTWxpbWxDYjlJZ3Y1WmowdEg2WHIxX3F5ZHhtZU5tNGZuZXlINmhScVc4bUtENTBTcmdlX21mbnFpSHF5dFdLSUl0amdqUzlpc3JNZUluNWhtNWZTTEx6V1pV?oc=5",
@@ -2196,6 +2174,28 @@
   "tier": "media",
   "published": "Mon, 14 Dec 2026 02:15:38 GMT",
   "found": "2026-12-14T21:48:46+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "822aa35f2c",
+  "title": "À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola 15 December 2026 | Impact Story, Stories of Impact",
+  "url": "https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/",
+  "source": "Africa CDC",
+  "tier": "gov",
+  "published": "",
+  "found": "2026-12-15T15:50:45+00:00",
+  "kenya": false,
+  "auto_skip": ""
+ },
+ {
+  "id": "ba14190a84",
+  "title": "Kenya enters final countdown to end Ebola outbreak - Channel Africa",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTc5TndFeHZzdHFXQVFsYV85TFVsLWpKNDZUX2dObzJVWnhINXJDS1NFNVNsLXhRVE5iU09mTkxoSFpJZ3NIbHRLNjdWUWpJdE5vOHJkVk9CZjdZZ3dMOFJBaXp6THY5TEQxZ2xEeDZ4UFpjcXI5Y3VUSmlBZDNQX25mclFaNkZJU1hhNExJVHI3T2xmeGZGNGdrQmRsdWdBSUxwQQ?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Tue, 15 Dec 2026 13:25:40 GMT",
+  "found": "2026-12-15T15:50:45+00:00",
   "kenya": true,
   "auto_skip": ""
  }
