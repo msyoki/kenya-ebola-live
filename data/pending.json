@@ -1,16 +1,5 @@
 [
  {
-  "id": "a8139344a2",
-  "title": "Kenya Launches 42-Day Countdown to Declare End of Ebola Outbreak - Medafrica Times",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMmJkRy1zdEFzM0xlU1ZYcko3UmVEdVEyUnZwWTdlNlB3dG9LcW51ejdDc2hsOTVnN1JEbjNicHFHSW95YThFRnlqWHZzYVNSWHRQS01WRWlJTEVIZW1MQ051RkI5ZjFnakNjWC1GTktuVkVnY0QtXzNneU1FdzR3eGhWc2FQdjFvMmc4cjFMek15NzJoX3ZCSmljZjRyOE9zVEpoTw?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 13:11:25 GMT",
-  "found": "2026-11-12T20:11:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "1f43b5eb3b",
   "title": "Kenya discharges last Ebola patient as regional travel restrictions remain - ITIJ",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYnYxYXVraU1VUVhOdE1FTVJVSTh2NnNhVzJPTmFFSTZodXRlTTlzZklfb2pxRGdZUi1KUU5mc2JyTzNvcXp0UE9LVjllU3lneW1KR3p2VGUxd0ZtUEpMMmQ3UXBXcnAyb21MNUJtdWlIdnlMSkpUUE41UE81MUZfWUc0QXJ0VExOU3pTbjlpMGF6a0VsVEFJYWMySUJ2V1JYV3hXSGlEWQ?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Thu, 17 Dec 2026 10:36:03 GMT",
   "found": "2026-12-17T13:52:38+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "c82be28667",
+  "title": "Kenyan court orders disclosure of US deal over Ebola quarantine facility - Modern Ghana",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBELTFtME9sOXJlSGJ6akpMeHNDQUZJbndqUmticDlpS2pQNENwRjFLb0FGQ3lvSEg2RjFKZVlKa04yYUlyeDhBUlJGRGhsbnhlTjhtTkhabUd3aDctUmfSAVxBVV95cUxOT0xNVmlxVTRLUzlrVmlEN0t4QVh0VGc3a0RsNW1kZ3RxNDFNWlVHbkRJay1QVmt2ampWX1hkWTZXeDhvb1BSRnN2eDByb2x1Zk1IdWw1ZzBoQ0hfVA?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 17 Dec 2026 14:03:26 GMT",
+  "found": "2026-12-17T22:36:39+00:00",
   "kenya": true,
   "auto_skip": ""
  }
