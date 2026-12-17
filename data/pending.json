@@ -1,16 +1,5 @@
 [
  {
-  "id": "179dfdd8d9",
-  "title": "CS Duale: Kenya begins 42-day countdown to be declared Ebola-free - K24 Digital",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVBsTTA4Zko4SFJ1TS1FUkYyaWhqb3dGenFOTDRHanpzOGJ5YXloSno5bUF6S051TVE2OG52V3EyR1VFM05fU1QxVUIzQklWdk1aUjNPeXNrN05MVkNwNVhhUVVXVmNlOWh2bWJkVVAtdlQzLVBxLXAwbTdkX29SSVFka3VIS1c3RkI1X2lnb1ZBanV1dGdJU0g1TEwwLU5DWlVubm13eEZNcFhNZm1SdkJjNA?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 10:12:04 GMT",
-  "found": "2026-11-12T12:02:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "4e36d3eb29",
   "title": "Maraga Hits Out at Ruto Over Ebola Quarantine U-Turn - Nairobi Leo",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRDZMalFORmRVM3VYWU9lWWZWdGdScFRaY2ktbHFKeEp3bWFSRFJEaXc2TE5KTWNabWFuc2hhMlNnQTdqQlNLMlFFUGFPWXhqOFR6MjJ2TzZ0N2ZRdzA4bTZnMW9GR1JSMUs5NWdONjJ1NUY3TWljTWstdnJOTG9HRklUUk4xcTBLQmt1Sk1YdXdVc2JHUUs3VEs4aXc?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Wed, 16 Dec 2026 20:52:00 GMT",
   "found": "2026-12-17T00:30:40+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "fdd29e81c8",
+  "title": "Kenya confirms four new Ebola cases, total now at seven - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGU5VXdfY3dvMWgzc0hvUnJlX2htdWJ1UFl5dDhYMnNBWFZERHNwQ1IxTFVoYndESEpsbmdFR1Vremc4VE0tZV9nUUtwcUwyVmwzUEJWNnp1Tkl5cHBiTFVGQW5ITlZDTkp4azQxUTBxd1N2bkJWN21Ec0FydnREWVpNWFBSZWxfel8yRjJrSlhDMk13bGdVTHY3aGUwelhDOHdzNlZhYjdWRlJNZGRwVjd6TzZfcDFMeGRfLXJ0ZW0?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Wed, 16 Dec 2026 09:54:50 GMT",
+  "found": "2026-12-17T06:45:00+00:00",
   "kenya": true,
   "auto_skip": ""
  }
