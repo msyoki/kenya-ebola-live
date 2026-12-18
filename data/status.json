@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T19:06:29+00:00",
+ "checked": "2026-12-18T22:56:11+00:00",
  "pending": 200,
  "sources": [
   {
@@ -13,13 +13,14 @@
    "ok": false,
    "items": 0,
    "auto": 0,
-   "error": "not well-formed (invalid token): line 3, column 347"
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "name": "Africa CDC",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "auto": 0
+   "auto": 0,
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
   },
   {
    "name": "News search: Ebola Kenya",
