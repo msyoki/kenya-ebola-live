@@ -1,27 +1,5 @@
 [
  {
-  "id": "6ce37e5adc",
-  "title": "Kenya discharges last Ebola patient, beginning countdown to Ebola-free declaration - The Spec",
-  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOelNjc2J0NlhSWUI2Zk1GQjZOYS0tUllFdGZ0alRPODFBZ3VfSk04WnVYVW5IdGtPSU4tRGd6bHRWVmNESHlWZ3kzYTV0VG13NWZqaExkWHpDTFZJWnVoSEpGT2t6X3ZJbTFpc1Q2amtYMGpZTDdRdEZyVkRlRXJ6NnN0TVNic3RLSmJqaUdqNDBJMHJTNGNaVTd2MmdBbklFSW5JdVp0RS1iR3ltMW8zUDYxUVJsR3daSDk3WjBrZUREUFBDU1RKdFlNYXB1ZmFLdUtlM1ZweFNZT0pRakRwZXM3YTMxbzlqWTBDdml6Z0NQT212OE1Icm50ODk4X3BJaWREa3lfYw?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 09:08:12 GMT",
-  "found": "2026-11-12T20:11:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "1a1589b330",
-  "title": "Kenya discharges last Ebola patient, beginning countdown to Ebola-free declaration - Oskaloosa Herald",
-  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUnNwNWRvMWZXSFBZZmRiM01jUEtKNFBjbE0yRnE1V1NmUS1FejViQnpQWFJGTU42TUZZRHdPNHo5eW1TZGNEQ3p4RmlWVWJlcDZ2RG8zNFNkQmwwX1d0NzVlVGwxQk9DVmtrdFNzbkZJWk91RHNpbUFpems0R1RvcjRHUTZ2cVBfVkhqWUxJX1BfZXdjRjZBZ3RXNmk2U2dNZjEyMUZWQldjRlRJV3hNM2JBZ1BOaktVeW8zTWx3RUpDczNTZURkMFBLeFFaWU5YMlljSGFwTzF3d0syT2JmQ05KWDEweGJHNVFmTGlndkFhNlI1UTlwRDFHVEY0OHlFVExqbjB5NA?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 12:32:18 GMT",
-  "found": "2026-11-12T20:11:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "3c9449b3c4",
   "title": "Kenya starts 42-day Ebola countdown after last patient discharged - https://streamlinefeed.co.ke/",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOel9hcFZOV0dGdWh5dWdRaklYWnZHVnEtWjJYOU00N0ZncGZPN3ptbk9IclB6SkhLWFBmX3hQOWFuQWcyakpVbVJzb1hEZllRT1lGTFFRZUN2X3BxQUpoNW5Qc09Mc1I3T2x4UDl1V21MUlJfS2ZYTTNncXlaZWlRUjJPSllYM1cwb2hOOV9wNkw3QnNJbWYtZGx2ZnFBblAy?oc=5",
@@ -2196,6 +2174,28 @@
   "tier": "media",
   "published": "Thu, 17 Dec 2026 22:55:41 GMT",
   "found": "2026-12-18T07:27:22+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "2c012e3fd3",
+  "title": "Sixth Ebola patient in Kenya discharged, one still under treatment - www.standardmedia.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY2Zxdl8tWEpzNUZFam54VDdXTzJtZy0zclZzWWpFNDNNRFlQUTlCUkN2NUlVb3d0eGJZUGl0RFVEVXIwaWVxc2ZpODlMNTRQVmQ5Q0huU0ZsOFdMbXdYYmQ5bEw2Y3JwWmJha0ZsOUtOajJoc1hvbktIempnODQ1QVVRMXhKbFZrbGVCSkNycWtyMmVzVk1iMm4wLXZLdnhKb2hraW13QmRIZ1pDbzZZcUNVZW43TzZ5UHRNQmZxM0VFWTB1aG11RmJ0RmFjcDBwWmJvLVdUNA?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sat, 19 Dec 2026 09:59:15 GMT",
+  "found": "2026-12-19T20:40:13+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "bc4bae3d76",
+  "title": "Kenya confirms four more Ebola cases, bringing total to seven - GhanaWeb",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNmdubllsN2pGNnRzUEFCVUJYel9LY1Jya1AyQjIwZVhWWTVvRXJXak9zWTdiWXNpVzIzb1p6TTd1RVFWZDJKVjg5NkJ1c2diWFpaSWFpeDlzLWE0T1plRERkdUpyT3Z6Tk9HM0xMNXFSQm51UjNtbFFqTUtqRDZ1NzNlZHNiRFg4LUN4dmhtazhQUVBjRlpYclBEVmJqbEFzek5zUFB4azItMG0zUkMtbk9LU2Y1ZmxHd2dGVTNTTi1UZw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sat, 19 Dec 2026 06:46:52 GMT",
+  "found": "2026-12-19T20:40:13+00:00",
   "kenya": true,
   "auto_skip": ""
  }
