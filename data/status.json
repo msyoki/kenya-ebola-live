@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T23:37:53+00:00",
+ "checked": "2026-12-20T02:42:18+00:00",
  "pending": 200,
  "sources": [
   {
@@ -17,14 +17,15 @@
   },
   {
    "name": "Africa CDC",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "auto": 0
+   "auto": 0,
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
   },
   {
    "name": "News search: Ebola Kenya",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "auto": 0
   }
  ]

@@ -1,16 +1,5 @@
 [
  {
-  "id": "3c9449b3c4",
-  "title": "Kenya starts 42-day Ebola countdown after last patient discharged - https://streamlinefeed.co.ke/",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOel9hcFZOV0dGdWh5dWdRaklYWnZHVnEtWjJYOU00N0ZncGZPN3ptbk9IclB6SkhLWFBmX3hQOWFuQWcyakpVbVJzb1hEZllRT1lGTFFRZUN2X3BxQUpoNW5Qc09Mc1I3T2x4UDl1V21MUlJfS2ZYTTNncXlaZWlRUjJPSllYM1cwb2hOOV9wNkw3QnNJbWYtZGx2ZnFBblAy?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 10:05:30 GMT",
-  "found": "2026-11-12T20:11:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "fdc6116e5d",
   "title": "Kenya starts Ebola-free countdown as Maraga attacks quarantine shift - https://streamlinefeed.co.ke/",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1hyb2Z3d2kzWEU2WS1fTEJmMWFXLXgyM3IzNjJnV2N2cDFURG9oUGVrMmRBTEhkZ2hYcUZKMm4yWkllenlSQ29sZm1STDR3UGhPRGxJSGNzWEVNRXhsaEF0ODJVeXZBOVJmVHF0V3oxTklIOG9kMDVVX3RjS2FwVGJOcDBheTVBdUZWdUI1X2ExQ2pDZVpjNjlqakpZcFZMTENSbA?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Sat, 19 Dec 2026 06:46:52 GMT",
   "found": "2026-12-19T20:40:13+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "e06fbd7309",
+  "title": "Canada Suspends Visas for DRC, Uganda and South Sudan Over Ebola - The Mt Kenya Times",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX1Y4Tl8tRGlfY1dGODZDMUhKcWlXWkN2b191bThSXzhMaVg4ekN2Qmc0cHV3Vk9rRi1UYkZ0Qi15MlNXaE16SU1rN1RtblpVOHFReklJdW0zenRSSnVGSG84VE53U2lidkpDRFlsZHRTMkp3dUtZb2FiY0twM0E3cg?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sun, 20 Dec 2026 01:08:17 GMT",
+  "found": "2026-12-20T02:42:18+00:00",
   "kenya": true,
   "auto_skip": ""
  }
