@@ -1,16 +1,5 @@
 [
  {
-  "id": "fdc6116e5d",
-  "title": "Kenya starts Ebola-free countdown as Maraga attacks quarantine shift - https://streamlinefeed.co.ke/",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1hyb2Z3d2kzWEU2WS1fTEJmMWFXLXgyM3IzNjJnV2N2cDFURG9oUGVrMmRBTEhkZ2hYcUZKMm4yWkllenlSQ29sZm1STDR3UGhPRGxJSGNzWEVNRXhsaEF0ODJVeXZBOVJmVHF0V3oxTklIOG9kMDVVX3RjS2FwVGJOcDBheTVBdUZWdUI1X2ExQ2pDZVpjNjlqakpZcFZMTENSbA?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 10:04:58 GMT",
-  "found": "2026-11-12T20:11:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "8bc3d03d1d",
   "title": "Kenya rules out foreign Ebola quarantines - Big News Network.com",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTTVLVjAyMWp4Szc4a2hjMWtOc1pHaFJCQ0g2cjdGVkNtbXNETFZESms4XzlXcUhUd1hzenliUTVRRU5pTzI1WFJDUHA4c2haSnFjREI5am1aVkVmQlBTc0xzb1B5VENjZUoyZ3NvRERia2hMcW01cnpMQmF0cFFEek9jWE1tSHAzNWR1c3ZSUUQ?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Sun, 20 Dec 2026 01:08:17 GMT",
   "found": "2026-12-20T02:42:18+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "adcffaeddf",
+  "title": "JKIA Ebola scare ends as 29-year-old Congolese passenger tests negative after isolation - The Eastleigh Voice",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS3BtS21CZFVkT3QxMjU4X1JBRjYycXloNXMxWnJEcVVlbHlnV3lkQXhrU3loMzROQ09wY3piaTFBZ0VmM1lmT0xicjRwUWF5ZEhTdC01QUdLRk5UM041RVBXV0hHWElaUkFfcXk3UFl3blNBTXdHaEc5TUtsTEJleDR1TEV6ZmNCWTRWRGJFNk9kN25xaHZIcjFGY2EyUkN1emV6TV9tUnE3U3dTUUd5ZkZKVFdxaHlEMjQ3aTRJUHFBUFA0YnBFeHl5VWpiX19aelZqcUctTmFSQQ?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sun, 20 Dec 2026 05:04:48 GMT",
+  "found": "2026-12-20T18:58:38+00:00",
   "kenya": true,
   "auto_skip": ""
  }
