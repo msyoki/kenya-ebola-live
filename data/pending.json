@@ -1,16 +1,5 @@
 [
  {
-  "id": "2847523839",
-  "title": "Last patient released as Kenya gears to be declared Ebola-free in 42 days - www.standardmedia.co.ke",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObHlaMENFTEc1dUFYUlBtcGEybWg1QmMzWUp6LS1lcUNRMXI2ZEJDUXVmanZ1RnVubV9heEFyT3ZRODEtZk5pdWJ2RFRvSURLTXpSVEFqUFhyVFJkSUtSYW5WRG1ybVJ0NFNNd0VCQVZkcHZDNzRxS2hQLS01bE5MeUlTN2xNZmVXMWF5Z1BiOVEtcFFtQThHbmRKWjktYlVJeUtOZUpuNUkzV21OUG5kLVlKUjVvNEw3MjV6X2dJaGc1dTh1dkF4RTFWME1TQUdIRGlVcEJB?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 21:30:00 GMT",
-  "found": "2026-11-13T01:15:17+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "5696e9eb55",
   "title": "Kenya starts 42-day Ebola-free countdown after discharging last patient - Daily Monitor",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbDNuLUtFOTkxT3NsMGZTWFNkTTZCSS11YmdrdENHQkhMcG1sdkRNdUoyMkxtei1mTlBKY3V6N3BYdElUcW94a0RwclNvRzRtc3VJclJUMy1OaGZ1ZmJUX1duTkdUMkhPcHRjM0hhTGZiNDlCbW1PQXJyUVVBblVZdVpJdm9TLUN1aEl3SjNMUlc3YzF0bUY2ZG1mWDRQOEFGYUw5MkN4Y1RFaXhGZmNHU0FzcE03eENX?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Mon, 21 Dec 2026 08:27:00 GMT",
   "found": "2026-12-21T17:03:01+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "01d33fc68d",
+  "title": "Kenyan health workers demand protection after first Ebola death - GhanaWeb",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTVRWM3RfVjFoTm03dUlUdHg4QkNVeDdxZkJnVXFCVTN0N2ozejVScnYxMi1BUEJSYzRTMTNkeUVYS0lNTV8waE9DbWtweVE3U0xEckxMV1dkWnIydkJJNUtNcS1nWDBHT1c4dGtwQUpnb2VwaTRzSGhod0hkNXFyS2RCblp4dDNnNUt2ZXVyNDR1aVRVUU1hZ2NWODI3cDNZS3lYb3lxTWFMWVNwRGJWakZvMWJTR0prRXpJSHozWTNKTnVGVlE?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Mon, 21 Dec 2026 17:33:43 GMT",
+  "found": "2026-12-21T23:42:27+00:00",
   "kenya": true,
   "auto_skip": ""
  }
