@@ -1,13 +1,12 @@
 {
- "checked": "2026-12-21T07:29:11+00:00",
+ "checked": "2026-12-21T17:03:01+00:00",
  "pending": 200,
  "sources": [
   {
    "name": "Kenya Ministry of Health",
-   "ok": false,
+   "ok": true,
    "items": 0,
-   "auto": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "auto": 0
   },
   {
    "name": "WHO Disease Outbreak News",
@@ -19,13 +18,13 @@
   {
    "name": "Africa CDC",
    "ok": true,
-   "items": 0,
+   "items": 2,
    "auto": 0
   },
   {
    "name": "News search: Ebola Kenya",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "auto": 0
   }
  ]

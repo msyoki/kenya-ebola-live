@@ -1,38 +1,5 @@
 [
  {
-  "id": "8bc3d03d1d",
-  "title": "Kenya rules out foreign Ebola quarantines - Big News Network.com",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTTVLVjAyMWp4Szc4a2hjMWtOc1pHaFJCQ0g2cjdGVkNtbXNETFZESms4XzlXcUhUd1hzenliUTVRRU5pTzI1WFJDUHA4c2haSnFjREI5am1aVkVmQlBTc0xzb1B5VENjZUoyZ3NvRERia2hMcW01cnpMQmF0cFFEek9jWE1tSHAzNWR1c3ZSUUQ?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 14:19:00 GMT",
-  "found": "2026-11-12T20:11:25+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "09dd9dd2e8",
-  "title": "Kenya discharges last Ebola patient, begins 42-day countdown to being declared Ebola-free - Africanews",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYTM4MjBmbTRCbllyTmV3aEhXUjVhaGV1ejhNWEdSLWU0TVR2M1d4ZlE2M0dNSHp1X3dmQ3FkWUZDdjlVbHYwYml6ODdNazhselRaa1RQV0oyLXl2MXFITElEMkZUTkg0QkRFYW5CNjVwUm14Z1FDdzdBMTVPWGV2LUVrUGdnb1Rpb3RnN0xzVGhPUlh3UEpfUEgwd1BvRG11RkhYV2dSY0dTRERIbG93SmxPdXJEaTlhd2V6QkVuQmljWmU5UUHSAcsBQVVfeXFMT01KOS1pZmUyQ1VXVXhEYjlvVWhLajBoaWFHOUdQTjdvOGFiTkFzSFRpcC0xR0Z5VHgwN0VrYUEwTm9Rb2hzWWt6c2VnLV83bFoydnVWWk1ETjZMeDR0NEdlb3BfM0lpUmtKV2dkN1FDbUF1YlE2WXZNYWlsYXd1bWN3M1pfYXVXZ3Q1bld6MVR3dWNFOUE3eWJOc1huZjV0MFJFYS1XY2JhdlREUTkta1JYZWt1dGJaaV9uSWdSampsaUROSWVLbHFlTVU?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 11 Nov 2026 12:17:31 GMT",
-  "found": "2026-11-13T01:15:17+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "a8656a2ee2",
-  "title": "Kenya to establish cost of Ebola response after expensive quarantine exercise - www.standardmedia.co.ke",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdFBOdjZzZ3paWHZDZDRnUUZZb3JaNVNfb3hNQWZKN25rcE90dVJkWHhxeTZHYVI5X3dVakhiZS1rVVItUklHZEh0ODIwRlpPMXdfcHpMMURoZXVzMml1YzVUQXVtWThYT1MwWDU1c1pGMkNSYlZiY09mTU5mNmRJTDZfZllTVWE0eDhpTHRWNFdueTlNMUpUd2lyclQ3UUhra2Vqb0Y5WVV1Y2NGN1ZMWjk1Z1drZzdpUHRNNWlvN1gzNXduaHFHcjdkbnYzdHBKc1Nwak1HbC1YNmc?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 07:46:00 GMT",
-  "found": "2026-11-13T01:15:17+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "2847523839",
   "title": "Last patient released as Kenya gears to be declared Ebola-free in 42 days - www.standardmedia.co.ke",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObHlaMENFTEc1dUFYUlBtcGEybWg1QmMzWUp6LS1lcUNRMXI2ZEJDUXVmanZ1RnVubV9heEFyT3ZRODEtZk5pdWJ2RFRvSURLTXpSVEFqUFhyVFJkSUtSYW5WRG1ybVJ0NFNNd0VCQVZkcHZDNzRxS2hQLS01bE5MeUlTN2xNZmVXMWF5Z1BiOVEtcFFtQThHbmRKWjktYlVJeUtOZUpuNUkzV21OUG5kLVlKUjVvNEw3MjV6X2dJaGc1dTh1dkF4RTFWME1TQUdIRGlVcEJB?oc=5",
@@ -2196,6 +2163,39 @@
   "tier": "media",
   "published": "Sun, 20 Dec 2026 05:04:48 GMT",
   "found": "2026-12-20T18:58:38+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "32a47b6932",
+  "title": "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola 21 December 2026 | Impact Story, Stories of Impact",
+  "url": "https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/",
+  "source": "Africa CDC",
+  "tier": "gov",
+  "published": "",
+  "found": "2026-12-21T17:03:01+00:00",
+  "kenya": false,
+  "auto_skip": ""
+ },
+ {
+  "id": "bb48a8ca3b",
+  "title": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response 21 December 2026 | Press Releases",
+  "url": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
+  "source": "Africa CDC",
+  "tier": "gov",
+  "published": "",
+  "found": "2026-12-21T17:03:01+00:00",
+  "kenya": false,
+  "auto_skip": ""
+ },
+ {
+  "id": "70e81be30d",
+  "title": "Kenya nears Ebola-free status in just 2 days after outbreak that claimed two lives - The News International",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2REU2NZWTBmSnBBVVVCdUNlY09NSjI4eW5OTktLRFhpdGJ2N1Qwck9Nak15d3d0OUhmWVBBSER5WGlST0pqa1UwYVVuZVI4TWoycGs1TGdJS0tlenNyLTJZRlgxWXktT25lQmlweHZFOS1tV2k4RE03S2h2N0l4OExtTEFucnE3V3ctVDl1WWN0RENLZWV0Vm00MUFFcDJuQVJEZWdzekxUc0JadHpfM2J2ZzlKNG1OWEpLZ19KSHFpd9IBvgFBVV95cUxNMnMwZjVHbHA1WHZvWVNaY01IbkhSQTA3Z2xRRVhlY09hRDA4WmNOaHA0RDRCeTJGa3Yzd0FDZjdNbnB2THhIdXF0NmhTcUgwLWYxUXFEMVVZeEM3N1dyMXZEUWRHeEV2RUdzRWd3UUZEaG9OVERUUS1vMTdnc1RLYzIteUM0cDIxcmRqemU5aTAyTHZnX2huLTVUS2F5YkFQVDJZRndwbDZFSjlrOFE2cXV2ZHBCcFRvNG1sbWJ3?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Mon, 21 Dec 2026 08:27:00 GMT",
+  "found": "2026-12-21T17:03:01+00:00",
   "kenya": true,
   "auto_skip": ""
  }
