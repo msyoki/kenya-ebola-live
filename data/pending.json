@@ -1,16 +1,5 @@
 [
  {
-  "id": "5696e9eb55",
-  "title": "Kenya starts 42-day Ebola-free countdown after discharging last patient - Daily Monitor",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbDNuLUtFOTkxT3NsMGZTWFNkTTZCSS11YmdrdENHQkhMcG1sdkRNdUoyMkxtei1mTlBKY3V6N3BYdElUcW94a0RwclNvRzRtc3VJclJUMy1OaGZ1ZmJUX1duTkdUMkhPcHRjM0hhTGZiNDlCbW1PQXJyUVVBblVZdVpJdm9TLUN1aEl3SjNMUlc3YzF0bUY2ZG1mWDRQOEFGYUw5MkN4Y1RFaXhGZmNHU0FzcE03eENX?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Fri, 13 Nov 2026 03:00:00 GMT",
-  "found": "2026-11-13T08:16:09+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "8973d7a7af",
   "title": "Kenya Faces Fresh Ebola Concerns as U.S., UK Warn of Outbreak Risk in South Sudan - Kenyans.co.ke",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkNhMXVQNFpqT09hSlNNYk9LdFVIeWlZZF9TYU90b0RURzZLZFJwZGxScHpFRTRLZU1Ob0hrTHhIbjhIbWg5UGdSdnBLVDBxS1pwY2pzMEI0a2VSVHUxc2ItRFB3SEtGNGNuVWxXNEFXYjhiMGphZFRpcUJSYnI3dmRmWWVhNVBiX2ZtdFFfQmxxRHR1QWhBSnFhRHY2c2VoX1RTckJZQVo5OGs?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Mon, 21 Dec 2026 17:33:43 GMT",
   "found": "2026-12-21T23:42:27+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "a521c7bd28",
+  "title": "Kenya confirms prelimary tests on suspected Ebola case come back negative - GhanaWeb",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGRmcXE1cWRabU1nTXZQVW5NM0NEOVQxSlFYSXhReU5rNTRXdEdQSnE3WkpXRVFrMmRBdnd6Yms2dGNvNUVYMl9LTlNsNkdLTkdiUXR3ZzJRaUJ5RUUzVVdIamRnWWZIOV9JUEs3Q0R3WWg4eDVKLUdWZEY1aGc2TFZBc19rOWFtVGtoTkk0Q3F2NmM1Rk9PTVVmbENuMVM5RDV3dDc0YU1lbWNtSDk4dzY4bzlsMG9ta1VZaFc2VWVHZ0lTMWpXZklqaHdfQ1htMW9v?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Mon, 21 Dec 2026 22:59:21 GMT",
+  "found": "2026-12-22T04:43:15+00:00",
   "kenya": true,
   "auto_skip": ""
  }
