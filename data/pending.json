@@ -1,16 +1,5 @@
 [
  {
-  "id": "76a1d05dd5",
-  "title": "Kenya begins 42-day countdown to ebola-free status after last patient is discharged - The Independent Uganda",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ2hGWWxsaHhEZjRRT0RLa2dUVkNQWkxmWmswRlhrRVVJTDk2Tnc1MlVVNUljcEQyM1BJUnJob0tya0t0UVBTWm5Hd25Wb2NVNGtzc1lQRUNlNGxvQS1pY1hENTRUdGhGSnc3dGNKV09vU1VWbmhZUFJaWksxYWNiVWFhY1YzV3lsUmRMSEVNUERWQ3BiT3dpaEtXcTktaGR6OTBUai1feUFJc01mZWVpMXNYVTQ?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Fri, 13 Nov 2026 11:00:01 GMT",
-  "found": "2026-11-13T16:35:34+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "2b4ce201a3",
   "title": "Africa CDC lauds Kenya for discharging last Ebola patient - APAnews - Agence de Presse Africaine",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMkJFZXQ1ZWFMLUZTVjZBeElPNEQ1cHAwNUoxVjhOd04zZ1FlcmxZNklxWDdTcW5MSVduVlJKXy00emtjNVRWRnRwcUExclp3dnIySVdQU0hVTng5VG1Yd18zZkM5WnR3cmxEWmpjMjZndWdLX1BvdlkxcVJuRVhNQlc0cXA?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Tue, 22 Dec 2026 06:39:58 GMT",
   "found": "2026-12-22T12:16:48+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "ebe59ebd8f",
+  "title": "Kenya's first Ebola patient dies at a Nairobi hospital - GhanaWeb",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWktROXVqMTNWMmlSejkzdWd6T1pQR0JqV0xUZ3FfRG9DWENJSnhMT1YwOXVuc0NiSUVpeHVuTFl5T2lHZWdHUW54cXBTcm93MnQ2VWdFazliY1dDTmQyczNGTHFOYVhhRFkzaXloc1RqZXJ0UTNpZmV0ZU00cENmMUpEOVlqZmtTYXF0SGdWOVBBck5lbkswOXc0Z3RQV0IwSFBhTG1YcmlzUG8wZ1V1S1dWaURLV3BMcEE?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Tue, 22 Dec 2026 16:43:30 GMT",
+  "found": "2026-12-22T19:30:27+00:00",
   "kenya": true,
   "auto_skip": ""
  }
