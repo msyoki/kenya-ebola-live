@@ -1,16 +1,5 @@
 [
  {
-  "id": "4f3963547c",
-  "title": "Kenya's Last Ebola Patient Leaves Hospital - allAfrica.com",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UbzAxX1FJSGFjT1I1LTRhZmFqdlFmcmE3VG55RkFHZ3VqM3R0c0F3STBKRXpoenlSSzJfbFBrWDJDakdHYUs4NVRySVplMlJGSUc3U0RxYUI5S2M?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Thu, 12 Nov 2026 06:47:37 GMT",
-  "found": "2026-11-13T16:35:34+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "a5c2a63f1b",
   "title": "Kenya to establish cost of Ebola response after expensive quarantine exercise - The Standard Media Group",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkhLS2t0d0xCU2dGQXZHYVhMYnFPSldRRS11Q3VGaDZTSWI4ZGpjUk4wRlpXRnBEU25jQVRnNXh1bXFCWFFMOV9aSHBUQTFEcTE3c1NaTzI2Zmd3NTBWdHpxVldqOENnWWduMnFHZE9idjBYZmxLa3JBcjBOZFA2THh6aTBGTVIwUnJUZlVTVGNPQkE1N2ZJekQzU0JkakswaDNXeEVxMW5yeHhEVmpWcE1GZk9pZFRMQm5scDJaeUpDd2V6bG5xR3BKU2hhcWlDUUJjZmxLeVExUGZwUUY0ckJmMWbSAeoBQVVfeXFMTU55bnBMM3h5NkpHbmVqLXNwSC1ZQUxkQV8tSG9EcVZNOGZNS3VxOU5vTHNxTVcxMVo4S0d4TXdvNFBHTWxsM2pXdGpwWXUzdlE1dzlBVUlnVGhhakJUdGJ2N0dwbmVxMEpPYVYzb2wxbUs0TUdYOUYzRE91eVJlblhuU09HU0NlMG9XWk1JZTNPakIzaWN5TFBZX3VuY2NvVnBsWGtkTUhMeTFuODV0bEVpR3lPcU9XVXU5N0l1MjdkSkFNbno5Y2lsdEEzQ2dKbzZkdTdYdW9Oajgxc1JGR2VUSFNQbEp3YmRn?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Mon, 21 Dec 2026 01:58:10 GMT",
   "found": "2026-12-22T23:55:26+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "d6397085c0",
+  "title": "It's over: Kenya to close Ebola chapter after two deaths - Daily Nation",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdzJBTGZlbnJuRUhKMk9xV1BLYkRRd0I2aFg4dzVwb3VRalZrcXNucGlyTVBCYS0wd09oVjB6eGtReUo3UUxiYV9LNnFiNHdTd1FwMjZMamJnNTEyblZET1kyMWplbEgybmZJNGZMTVNveURnQTd3b1R6amxYMTlDX25sbHkzdHlJczREUDlDTmp6Slk?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Wed, 23 Dec 2026 03:00:00 GMT",
+  "found": "2026-12-23T03:57:44+00:00",
   "kenya": true,
   "auto_skip": ""
  }
