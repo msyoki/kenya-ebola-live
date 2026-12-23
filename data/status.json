@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-23T18:00:22+00:00",
+ "checked": "2026-12-23T23:19:58+00:00",
  "pending": 200,
  "sources": [
   {
    "name": "Kenya Ministry of Health",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "auto": 0
   },
   {
@@ -17,15 +17,14 @@
   },
   {
    "name": "Africa CDC",
-   "ok": false,
-   "items": 0,
-   "auto": 0,
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+   "ok": true,
+   "items": 1,
+   "auto": 0
   },
   {
    "name": "News search: Ebola Kenya",
    "ok": true,
-   "items": 50,
+   "items": 25,
    "auto": 0
   }
  ]
