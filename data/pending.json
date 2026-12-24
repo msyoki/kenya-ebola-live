@@ -1,104 +1,5 @@
 [
  {
-  "id": "32a47b6932",
-  "title": "Beyond the frontlines: How Furaha is building trust and protecting lives in the fight against Ebola 21 December 2026 | Impact Story, Stories of Impact",
-  "url": "https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/",
-  "source": "Africa CDC",
-  "tier": "gov",
-  "published": "",
-  "found": "2026-12-21T17:03:01+00:00",
-  "kenya": false,
-  "auto_skip": ""
- },
- {
-  "id": "bb48a8ca3b",
-  "title": "Africa CDC and WHO High-Level Joint Mission Supports the DRC Government in Strengthening Ebola Response Coordination and Scaling Up the Village-Centered Response 21 December 2026 | Press Releases",
-  "url": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/",
-  "source": "Africa CDC",
-  "tier": "gov",
-  "published": "",
-  "found": "2026-12-21T17:03:01+00:00",
-  "kenya": false,
-  "auto_skip": ""
- },
- {
-  "id": "70e81be30d",
-  "title": "Kenya nears Ebola-free status in just 2 days after outbreak that claimed two lives - The News International",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2REU2NZWTBmSnBBVVVCdUNlY09NSjI4eW5OTktLRFhpdGJ2N1Qwck9Nak15d3d0OUhmWVBBSER5WGlST0pqa1UwYVVuZVI4TWoycGs1TGdJS0tlenNyLTJZRlgxWXktT25lQmlweHZFOS1tV2k4RE03S2h2N0l4OExtTEFucnE3V3ctVDl1WWN0RENLZWV0Vm00MUFFcDJuQVJEZWdzekxUc0JadHpfM2J2ZzlKNG1OWEpLZ19KSHFpd9IBvgFBVV95cUxNMnMwZjVHbHA1WHZvWVNaY01IbkhSQTA3Z2xRRVhlY09hRDA4WmNOaHA0RDRCeTJGa3Yzd0FDZjdNbnB2THhIdXF0NmhTcUgwLWYxUXFEMVVZeEM3N1dyMXZEUWRHeEV2RUdzRWd3UUZEaG9OVERUUS1vMTdnc1RLYzIteUM0cDIxcmRqemU5aTAyTHZnX2huLTVUS2F5YkFQVDJZRndwbDZFSjlrOFE2cXV2ZHBCcFRvNG1sbWJ3?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Mon, 21 Dec 2026 08:27:00 GMT",
-  "found": "2026-12-21T17:03:01+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "01d33fc68d",
-  "title": "Kenyan health workers demand protection after first Ebola death - GhanaWeb",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTVRWM3RfVjFoTm03dUlUdHg4QkNVeDdxZkJnVXFCVTN0N2ozejVScnYxMi1BUEJSYzRTMTNkeUVYS0lNTV8waE9DbWtweVE3U0xEckxMV1dkWnIydkJJNUtNcS1nWDBHT1c4dGtwQUpnb2VwaTRzSGhod0hkNXFyS2RCblp4dDNnNUt2ZXVyNDR1aVRVUU1hZ2NWODI3cDNZS3lYb3lxTWFMWVNwRGJWakZvMWJTR0prRXpJSHozWTNKTnVGVlE?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Mon, 21 Dec 2026 17:33:43 GMT",
-  "found": "2026-12-21T23:42:27+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "a521c7bd28",
-  "title": "Kenya confirms prelimary tests on suspected Ebola case come back negative - GhanaWeb",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGRmcXE1cWRabU1nTXZQVW5NM0NEOVQxSlFYSXhReU5rNTRXdEdQSnE3WkpXRVFrMmRBdnd6Yms2dGNvNUVYMl9LTlNsNkdLTkdiUXR3ZzJRaUJ5RUUzVVdIamRnWWZIOV9JUEs3Q0R3WWg4eDVKLUdWZEY1aGc2TFZBc19rOWFtVGtoTkk0Q3F2NmM1Rk9PTVVmbENuMVM5RDV3dDc0YU1lbWNtSDk4dzY4bzlsMG9ta1VZaFc2VWVHZ0lTMWpXZklqaHdfQ1htMW9v?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Mon, 21 Dec 2026 22:59:21 GMT",
-  "found": "2026-12-22T04:43:15+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "3ca9df6a68",
-  "title": "Kenya's Ebola-free countdown enters final stretch as travel curbs persist - Daily Nation",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcDhPc2pNTTNTelViR2tSNDlQMWVyT0tvTWZUdG9kdWVkRjlOSUNjZlpONWZ4Rmtway1iQTRQWVBMY2FmUHZNZ3c0SnJlLW9waFB0bzlTRUpSYXdZTU5zSjRULUF5THJySVFodFFaVWZjYzV3VzJFblpXUTZEajRRNUxsR3paS2ZHelNQeWhBZFIxTDBDcnB2d2lJeWVmWjVSbV9YT21Wemw0OTJsa0o3eGlVckViX3FD?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Tue, 22 Dec 2026 10:00:00 GMT",
-  "found": "2026-12-22T12:16:48+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "349062ab1b",
-  "title": "Kenya to announce Ebola free status tomorrow - The Standard",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONUpObFJwREpCN0lDUkN2b3J0T1gtZkNNUFFfOTRNdEVVRlg3RVUzanMtZEJQWnVvaWNmSXk1MklsdUdjRzdOLTkxWGxkNktDdGdXbnMycHRWcElaY1FrZDlFZjl1Ukh0Q2FweHNLTHJfQTdTY3hmMVNheW8ycmMxc0l4ektCcmhRQy0xQjBOeWRqaUJKYnpyLUh4VzhJU3NQQW95VkpJWURGUmttMHpieUFYUV9oQlNzSWc?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Tue, 22 Dec 2026 08:23:00 GMT",
-  "found": "2026-12-22T12:16:48+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "9f3f0939a8",
-  "title": "Excitement Grows As Kenya Prepares to Declare Ebola-Free - Dawan Africa",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamllMTVWVnVtVG1MUEFqRzlxZkpmSFA2YUhzNjFTNVprS3BzR3NUQzFpSjlmVHd3b1dtZVJTaFBHRGtLUjJSVzNkQnNzX1B2UWlkM0ZSaEZyQmNmbTF1RE9NTGZfc2xRal9rTDRWU1IzQ0FNT01DcjVDdEF1eXowNHBhQ1BOZ2xiU2hUS2xZVQ?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Tue, 22 Dec 2026 08:40:02 GMT",
-  "found": "2026-12-22T12:16:48+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "5712127339",
-  "title": "Kenya confirms eighth Ebola case amid widening regional outbreak - GhanaWeb",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1ExZDYxa3lyMk5oOW13WTZ1NjB4SHUzQXZyczhfaHJoUzVqOHZkOE9DVXVpUE5pUC1UdkkxSFFMNnE0N3pUWVhuRG9mRkpkVWE0X3Z1Q3g3bmQ5STBtQmlEckVOMjdiUUo2RGowTHI4VG5Db1NBQk55MjAwYVZZTlluYnBVbEgzQUJXWXdfTjM4LXVONW1fd0RCcVlWU1JmX3k3VnNzei1KV0xHQkk2eGxkdWhKeUowM25DR19DelRhZ1gwV2VV?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Tue, 22 Dec 2026 04:56:50 GMT",
-  "found": "2026-12-22T12:16:48+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "fc472924f5",
   "title": "World: Kenyans arrested protesting US Ebola centre - NewVision.co.ug",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLVM5Q2dmaFdsNDA2MERoX2RXQ2VyYTFOV0RSX2FRNHItcmhzMlVOZVliVjlmTzIzaW9WYUM4WmwxWGRCYTY3RTNzOUJfVm9OVkJjM3F2cmtOQ1hkZGRwelhGNTVQbUFQODNqdnFScksyODgyZGNvUnlfMWxrcjBDaTdycF95TmhvQ2RqZmptVVJjY3NCNm5OYW9yMjNyejlNcXQzVEp3?oc=5",
@@ -2196,6 +2097,105 @@
   "tier": "media",
   "published": "Thu, 24 Dec 2026 02:59:51 GMT",
   "found": "2026-12-24T11:02:57+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "822aa35f2c",
+  "title": "À Bunia en République démocratique du Congo, des journalistes s’engagent à informer pour sauver des vies face à Ebola 15 December 2026 | Impact Story, Stories of Impact",
+  "url": "https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/",
+  "source": "Africa CDC",
+  "tier": "gov",
+  "published": "",
+  "found": "2026-12-24T17:51:12+00:00",
+  "kenya": false,
+  "auto_skip": ""
+ },
+ {
+  "id": "eda4258342",
+  "title": "Inside Kenya’s Ebola Response: How Ambulances Moved Suspected cases Safely - Health Business",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUY2aWgxaTJLTFVYaXlzZVJqc01xXzBQTXMtNjdSem04WDd0S3dQNjl0OF8wd1dUUlVqeU4yaGVtY3RMMUJqa2VHUFVfOVp1azBNQ05wVmtncmtwSFRibTFHX1k4NjUxcnd0cG5yOHJWaXpGZ25nMXd5aERNcjN3RExsNDdIQXJBWVlfRW55dHRyekdFOUZ5MWM3T2xLZVh2Z0s3RVlNbGJ0YVZD?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 24 Dec 2026 17:18:58 GMT",
+  "found": "2026-12-24T17:51:12+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "06d3a559ea",
+  "title": "Nairobi Hospital seeks Sh100m refund for Ebola treatment - NTV Kenya",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdndGb2dheTZ2TG1MOHRYY21seERUUUx5S2gtNkVEckhmWHJpeFlnUFR2VkZ4cEJfVDBlcG8zWHh2N3lQdjFqQUpHdWFDekdlNUtySE1hNy1BSTMtOW9faHNOZ3hBWm9UR3JjUW5XdTZTb3FWOUtxME1CSU1KaUludHQ1NmRoNzdBMTREY2tB?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 24 Dec 2026 11:16:13 GMT",
+  "found": "2026-12-24T17:51:12+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "6283051363",
+  "title": "Kenya declared Ebola-free after 42 days without new infections - APAnews - Agence de Presse Africaine",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVzlwWUszTzBDYklPMDZFSzRaMWhlR2hGN016dUp4dnZOdjR3YVpBc1VoSllFS1p0VGtBa3RxaU1MTEVPeXEwNjVTVWlxNHkzMHZNQjNWZGE5NjhVWlBEQ3RZLWlvNktVaG04SFpyNHlySzVmT1ZmdDdycFlueGxrUFRLdDQxLS1JMW5J?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 24 Dec 2026 12:06:15 GMT",
+  "found": "2026-12-24T17:51:12+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "3f33b16b1d",
+  "title": "Kenya formally declared free of Ebola as outbreak rages on in Congo - Qatar Tribune",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclZLZVlHXzVabFY3X1Uta2dTeFNOZzNGc1QzVlFaeTVEb2NuVjZwUTBrUHdEcUZteGl0V2NIMFQ4M3pFbWwyX1htVm1zdHJPdHMzVmNqZk1BSy1aYjdMMDBJZm5UQlFUOFdGNllIczQ0a2hpSnNiamZzeVVldHdPTU5GMnpBWS15UFFrRFRRNmNJcHk4VlBGS1N2TXBNd2Y0QU1SaVl3dnBua2pTbzQxYVdjU2Q3alBMeFE?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 24 Dec 2026 15:27:01 GMT",
+  "found": "2026-12-24T17:51:12+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "938450593e",
+  "title": "WHO Declares Kenya Ebola-free - RTTNews",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53M0RscjZXOHE5T1pXa0V4N1pCZ1B1RGNhbWVpcUJid21LR0JoYjI0Sk5CVUNGM1VIZU02eTZjd1d4VUN0QmRnUERSam5uTkw0NGJORlBXM2Q3b3owUEI4d2NuVlZXanpscUVGX0l0VGpweERZ?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 24 Dec 2026 10:11:00 GMT",
+  "found": "2026-12-24T17:51:12+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "44e5a85ef8",
+  "title": "WHO Declares Kenya Ebola-free - RTTNews",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93OWdheG15VkdWLXNUR21TRVAteVNHd2paUWlmQUdrQzNPZlRxdUNaYXlRZ3h6UWlNUGpsY05Ta00yTFk1YW9MX3dPVDE4SV8zZjBveU0wR05NRDFwaG9rUy1NdWRTVHZGT1h4eVgtdDRSeC1LbDlIcGhR?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 24 Dec 2026 10:11:00 GMT",
+  "found": "2026-12-24T17:51:12+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "a036d046d9",
+  "title": "Kenya declares Bundibugyo Ebola outbreak over after 42 days without a new case - London Daily News",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR29SU0Q5bk91LUxPLUJucG9TaE9DLVZsczlLcHBab3ktSldxbVE1aF8xUkdSVlprSFl6eFdTbkpnbHJ0Z2J6b0FQVjNlOVRVLTVMMjlzZU1TV2xWT2o5QVVOTGhFdnFJajNQaWM1eEcyYW1VWkR3bGFweWZLT25nMDJkOG5Ha2xCYVhyYmRDRHNXcWZub3JYM2hGM25yUFdSREVEV0RUdDhiN2d3?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 24 Dec 2026 15:16:26 GMT",
+  "found": "2026-12-24T17:51:12+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "e50a9e1503",
+  "title": "Kenya declares end of Ebola Bundibugyo outbreak - Johannesburg Sunday World",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV2ZHYTdUTllxNUhHcTRhMl9POGFDY3gyNFB6N0FlQ01VWjdDNlREUExVXzNzOXI2M1NMY1hOV0tKVkpMSmNaQURuNHR1ZnNadzlCbkF6eTU2OHJ1UHVPMWVDUlcwWWdna0JhdkQwMmNlVFVlUlJDbkJ5Y2h4TzlzRk1RdFpxa3NN?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 24 Dec 2026 14:00:57 GMT",
+  "found": "2026-12-24T17:51:12+00:00",
   "kenya": true,
   "auto_skip": ""
  }
