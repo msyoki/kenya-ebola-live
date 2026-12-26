@@ -1,16 +1,5 @@
 [
  {
-  "id": "83dcdc75a8",
-  "title": "Kenya declares Ebola outbreak over after two deaths - The Senior",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcF9zbTJBeFd1aHpEYjR0UDhFVFBjUl9mYTlmd01oRjFxS2NYVUVPMnVSbjRzREFZQ1pVd1VnSnpzM29fMlY1bDRIQnBqNXByZWhlNWk2UTNlbUxxM2FwMWRSOXZHNjJwVmlTQUs3VW14WUhLaHhGM19pVklXaG10c2dueEFVQThGRGFkeGxmY0QxSkJXTkZ6NlpuMA?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 07:07:40 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "fcbe929f1d",
   "title": "Kenya Declares Ebola Outbreak Over After 42 Days Without New Cases: 21 outlets compared - NewsCord",
   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMjFPVExKWkhaRHlJX1l6eWVIRFA2aG5jcVlSR3l6b1p5VEZKbmJFRllBXzRxMGQzWmVWUUptN0YwNVgxS0FWZFNmV0NYelFJMDFCTG9UWGFQclZHV2tiS0l0ZDRDek5xb2JBWnJtekdVUUprd1hFeEpuRHpwcXFkYl9pbm12bVRIZnUxdVU3aEs2MFd3Nm1XSXh4STFoUEtDc2drbVotUnNQMzFyYXk2RXNzaVpnZlo5VE9zNWZPTGNPalU0aTN1ZTd0X3Q0UVYzbHNxdjUzVQ?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Wed, 23 Dec 2026 22:01:22 GMT",
   "found": "2026-12-25T21:45:52+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "93c0a47c60",
+  "title": "Kenya declared Ebola-free after 42 days with no new infections - Denver Gazette",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc2pZeXZPSUhaNWN3dnE4N1NrWG43WS1qMF8wNXFsR2lYQm1RZHRSZlYwUGtRUExGdFFRQWU0bjVlYmktM0V6UGwzdm5sUWJ6S1RycmdYU3dTVTAtRXZLTzVyU3B6OTg5OFFlZFROS0RzQWNQRE1qQ215dl9wTE9COVd5ekEydUw0MFA3YXNZQnB0OVVTdEc0b3BiQ2JObDh0OFhuQnVQcw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 24 Dec 2026 15:03:12 GMT",
+  "found": "2026-12-26T01:54:11+00:00",
   "kenya": true,
   "auto_skip": ""
  }
