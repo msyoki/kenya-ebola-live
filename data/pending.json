@@ -1,27 +1,5 @@
 [
  {
-  "id": "42b4055f4d",
-  "title": "Kenya yigobotoye Ebola, Amerika yavuze ku kugaba ibitero kuri Iran: Agezweho hanze - IGIHE",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWndDVjFPeFl0UFJJbXQzQmptYkQ1NlZRTm9LRVB6bVBUamZVU09MclZEOTU3WC1nSFVLUFVOSWFDMlVOdlFLeWlmUnNEV0Z1M2lKRHQ1VkVvUGVYSzJpQTU2cmtSZW9LZTJYdXdFUF9iRVZnVU50M0NnelpfVThKX2EyYzc1VlhENlNkQUIxSzZtdHJURWtRbVZuaVhDUWdQTzhsdXo1SUh4WDNKR3BjT3czdUk?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 08:05:04 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "1a0828963e",
-  "title": "Health: Kenya declares end of Ebola outbreak after 42-day countdown - Gulf Daily News (Bahrain)",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMm9RMkd3aERXYTlEOFBnSTdlQ0dOcDlFM2hPY25KNndlcXhuTkJHZTlaampCQzFhdnJqcGc5TDh5NmpKbXdJdWV3UmNmblY3bkh6cmNpRVJ3V25Gdk16bzk3UGkxRkVEQTI0dG5KdEhDamhEeVdFMVhROXB1RklCa1JUVmNNWlhOUWlMbzJSUEtvS1l5ZUc2N1V6UzZfZDFKQXBF?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 07:03:27 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "cfeae605cf",
   "title": "Kenya Declares It’s Ebola Free - Taarifa Rwanda",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IMG1VX2JNMzhIQmU2enFRdUFOUFFpdXRjSkdDMjR5a2w5bWdhazlVMGpMQ0JCTHR0eG1nWVJUNXRTWHBRVms5VTF0UXhTcDRyR0dkdkpVSHczRG1PZVNMdFNNLWNVNVphR1dVXw?oc=5",
@@ -2196,6 +2174,28 @@
   "tier": "media",
   "published": "Sun, 27 Dec 2026 04:58:30 GMT",
   "found": "2026-12-27T09:04:33+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "ecca40d63b",
+  "title": "New Details Emerge on How First Ebola Case in Kenya Was Handled - Kenyans.co.ke",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWM1V1RDUjBFWThvYU4zMVB5R3pSS1U0MWdCYlF0OFhrREdCYXhLS1N5MnBEQks4dXNaWjZIYVhLZVpLZURNT3FjcnFxNEN4RjhkS19PQk1uVENYZ0hkMEpsekVPN2g1SW1VM3NJT0VQQ3Jjb3daYlM3ZDQ5b0JfTG91a0ZDdDA5YW5EUU1sZmRNNDBXcDFmMUxubC1jRlF6SzBfV0R1bUR2eGVFQXF6SWc4WldwZw?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sun, 27 Dec 2026 09:06:37 GMT",
+  "found": "2026-12-27T16:24:45+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "0b9ab431e5",
+  "title": "Maurice Waka: Doctor who treated Kenya's first Ebola patient recounts armed police escort, 36 days in quarantine - The Kenyan Diaspora Media",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOenpCOEVPckt3RXE0dnI0LUFycXF4NkRGS3hyTUNpZm9nNEtiQmRkNXJYQjBQcnNhd0VKS1NCMWVmQk0xaDUwazR4dXRBVVhwc3c5RlotSGtYWVhZdjZMQzNrZmpFaVllWlhnZllrOXZTV0o1ZHZ6U0d6NUVoVEJFSkVMcWhvamtCWlFycGFaRFladjhlSlRUVWxsRDZ1QVZaSnJrVFdEQ2RCWUlvZjlrSmpra3E3Y0lYeU0zWENYNi1kd182OGV2Q0EwSGRIMzNDRWhyb05XUTdRMmlYRjVJOWk5aG5SMGxm?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sun, 27 Dec 2026 11:01:12 GMT",
+  "found": "2026-12-27T16:24:45+00:00",
   "kenya": true,
   "auto_skip": ""
  }
