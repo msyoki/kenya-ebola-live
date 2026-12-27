@@ -1,27 +1,5 @@
 [
  {
-  "id": "258d559b25",
-  "title": "Kenya declared Ebola-free after 42 days without new infections - igihe",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQXBaOWJWY1pHa29JQXZYa1NNNWhvRVk4Z25Gb1EzYm1uSXc1M1Q0d09abU1qOEZyZVJwTjBDVWNrQlpaVVJiR2M4NXRHaFJOUjR5UHE1ODc2LVRsdlB4SmN1dGpoczJOeGpmanlNT0xseWN3NVpkendUSU9QREZvLUQ1dmU0OWMwNlFlRTVneU5sMm54bk42YTI4SUlNbmc?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 09:35:58 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "1d17aa8b92",
-  "title": "Kenya Officially Declared Ebola-Free 42 Days After Last Case - Mena FN",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdkNtLUVSb3dXQ3NrN1pmS2xxcFBWNXlGU2hBbTEybWJvSF9fam1WMS01Q1hfdmtUVkU0Ni1HWjhmQmFjaXpnNGVReFdveHB1ejJET09xZVFMaG0ycDVCT1ExN3lHSTFkaGZKa2Y5dnExS21OdVVWRmZjbTdfWUJGazZsc0ljTjBTSHpySkU2UnFVT3Bl?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 09:18:17 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "42b4055f4d",
   "title": "Kenya yigobotoye Ebola, Amerika yavuze ku kugaba ibitero kuri Iran: Agezweho hanze - IGIHE",
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWndDVjFPeFl0UFJJbXQzQmptYkQ1NlZRTm9LRVB6bVBUamZVU09MclZEOTU3WC1nSFVLUFVOSWFDMlVOdlFLeWlmUnNEV0Z1M2lKRHQ1VkVvUGVYSzJpQTU2cmtSZW9LZTJYdXdFUF9iRVZnVU50M0NnelpfVThKX2EyYzc1VlhENlNkQUIxSzZtdHJURWtRbVZuaVhDUWdQTzhsdXo1SUh4WDNKR3BjT3czdUk?oc=5",
@@ -2196,6 +2174,28 @@
   "tier": "media",
   "published": "Fri, 25 Dec 2026 18:22:32 GMT",
   "found": "2026-12-26T07:55:55+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "210cbdb3ed",
+  "title": "Ebola outbreak: DRC death hits 7,021 as Kenya remains free of virus - People Daily",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORmwtejJQZWg3LWhrVU94VDhtbjVsSllsSjRfWWVHZlMxWDFHZDdiRFczd2V5MG1fYmt5eGNEZzVlZUdxOHRteFNMa1F0X0RCbGFyMmZydUVxdmM0VnJDM2VxMzJNSnNGQTVTOW1naXhXZGcxZ3UyN3Q5MkxyX2F6bGRtUTRRRDRiSGE4WDE1QnBranhCSkFyM3pZdFQtaDg?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sun, 27 Dec 2026 05:26:34 GMT",
+  "found": "2026-12-27T09:04:33+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "154064ffa9",
+  "title": "Doctor who handled Kenya's first Ebola case opens up on the ordeal - Daily Nation",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR29fZFFQYVM5YXV3SnpMQlBqUDFxbENpZTBoZzg2enJGQVpnRmw0cUF4X0dUc3ozQzVGN1dnamNZZldvM1VweE9sX0VJRjlkR2o2eUd6Tm9uNzhNb1p5Q0FiOEhSOG40NTlKU3RBTDBjTjJvQmhxR1J6ek8zczBwVUlvYnhkcHVqS3U3M3h0V01ocFlyeFlpbUd2Q0l2OHZ4dDBkVlktNk12TV96RENv?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Sun, 27 Dec 2026 04:58:30 GMT",
+  "found": "2026-12-27T09:04:33+00:00",
   "kenya": true,
   "auto_skip": ""
  }
