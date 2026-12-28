@@ -1,38 +1,5 @@
 [
  {
-  "id": "cfeae605cf",
-  "title": "Kenya Declares It’s Ebola Free - Taarifa Rwanda",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IMG1VX2JNMzhIQmU2enFRdUFOUFFpdXRjSkdDMjR5a2w5bWdhazlVMGpMQ0JCTHR0eG1nWVJUNXRTWHBRVms5VTF0UXhTcDRyR0dkdkpVSHczRG1PZVNMdFNNLWNVNVphR1dVXw?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 10:00:59 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "982565ab57",
-  "title": "Kenya Ebola - The Batesville Daily Guard",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUVNb0lkVVB5S1c1NV8zZnpQaENwM3lqSVR6MlNPUTVUNXNoRkp1bGV5QmlyR1NQa3lUYnVHeURXWU04M253allFaldHUmpkejc1d3pCbXNHeDJuRFR4T2dxWTVRbk1oUE1QQkFJekNLcXYzWmJLSnNiSHRVT3YzSmxZY21xLUJoV1gweVIxTks4M1dWN0tuTml2eDJJTUU?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 08:49:17 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "444c3c1fb7",
-  "title": "Kenya declares Ebola outbreak over after two deaths - Illawarra Mercury",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGpzVVgwNERaWjR2SkVhRTBGeGNsa2Ntdm15d2RzTWxsV2lwTWZYb0pkYnpJTmtDdDROczBOalB3T1doT3otcjh5aml3MGFvakh6VGFMbFdxbjlYV0o3dFhZd18wT1Z4a0VlQmFPRzNzcUhsNlB2ZFhnYWZaTnVvd3h0Nlp0NGJJLTdzWjk5UmpsN1hrTUdtWEF4S2RMeG1fWGFISg?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 06:58:59 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "9d51c81453",
   "title": "Kenya declares Ebola outbreak contained after 42 days - 5050 Markets Kenya",
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SVkVYNENnLWtSWkprcUZERWt0bDhzcnBDTHlZelNtdWJKcHpObi1BQzhhZEtqZGlBU2pzRG14bTNrOVZtckZRd3pSeG81eFBiOVJZaTAxRi1nWG5paUJ2MnFYbjNvZ0hjM0o3UTVZbw?oc=5",
@@ -2196,6 +2163,39 @@
   "tier": "media",
   "published": "Sun, 27 Dec 2026 11:01:12 GMT",
   "found": "2026-12-27T16:24:45+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "25d5757814",
+  "title": "Kenya Officially Declares End of Ebola Bundibugyo Outbreak",
+  "url": "https://www.health.go.ke/index.php/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+  "source": "Kenya Ministry of Health",
+  "tier": "gov",
+  "published": "",
+  "found": "2026-12-28T17:59:00+00:00",
+  "kenya": true,
+  "auto_skip": "Nairobi already has a ping; a repeat mention needs review"
+ },
+ {
+  "id": "fac03577d5",
+  "title": "Kenyans urged to stay alert for Ebola as health officials maintain surveillance after outbreak clearance - The Eastleigh Voice",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdFp4bmYyYmFFNUFsNEpkOXY1Mld2elMxWTFPLXBJUUxzRnFhRlJuSFJZQ3dVY3FJWUVMSkNrbVJkSk5CSDEyMzMycFpjNUE5amRiVWFGaWJmMUZfX3JwOVZDNzFmVTNfVUJpbGdBR1dWcEdsS3hsZjZEQjZaWXRjbXdaOWdKS1R5MXNMY1gzbC1melV6elpYZzRzd19PZjB2NzNJU1hHdEVBN3VUZXItTEJvM3VsSVJvRnc4X0FvYWJNU1dUSVpzV0k4cEp1R1FxYjB2MTgwYUhFRGNIaU1mbg?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Mon, 28 Dec 2026 12:06:13 GMT",
+  "found": "2026-12-28T17:59:00+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "9c363bb4e5",
+  "title": "PH Embassy in Kenya alerts Filipinos after 1st Ebola case confirmed - Manila Standard",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTy0tOWxkbEtOdGZ6VEZfTnoxRGRHNlhfX0dtTnYzTXMwVDJvT2stRWdVMU16enBMbkJLdmEza2VMakdsanBkUVNndWFxVVktcnlBVWZTbkREVlFZeGhFakd0V1FwUlJ2R3gzNG9WVkVaUHRaQ3NkVnlfLWNzSVFOaS0yWDBTaGt3Zk9pZTNfei1ZVTBpWDliN2dDT1Y2SjlW?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Mon, 28 Dec 2026 07:43:18 GMT",
+  "found": "2026-12-28T17:59:00+00:00",
   "kenya": true,
   "auto_skip": ""
  }
