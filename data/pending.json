@@ -1,27 +1,5 @@
 [
  {
-  "id": "9d51c81453",
-  "title": "Kenya declares Ebola outbreak contained after 42 days - 5050 Markets Kenya",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SVkVYNENnLWtSWkprcUZERWt0bDhzcnBDTHlZelNtdWJKcHpObi1BQzhhZEtqZGlBU2pzRG14bTNrOVZtckZRd3pSeG81eFBiOVJZaTAxRi1nWG5paUJ2MnFYbjNvZ0hjM0o3UTVZbw?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 06:15:07 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "5962e4e07a",
-  "title": "Kenya declares the end of the Ebola outbreak after 42 days without new cases - arabcanadanews.ca",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVjlMY21GcDJDci0wY3hRWWcxTi02YnB4dGVJQ29tbnNLNGFvQUxWMi1YVWtKdVpSZTg4OE5Xd2hrUk9aejRFanZFV21XODFEQnZzeDgwTjhPSnhfeVFJbVdZcUVsSkhtMU5VQmhqS1UwRm1rRzJnX2RIYkt4VXdRYzdEOUNTc3N0Q05VQ25aMTU3bmZacnlCNUI0UEtCTVFINEV2cENhNHNIbU1JQmV2YlRZdw?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 10:30:24 GMT",
-  "found": "2026-12-23T11:07:29+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "6d5ecdba32",
   "title": "Kenya set for Ebola-free declaration after 42 days without a case - 5050 Markets Kenya",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vbjFiaGxqUkEwV0VjYmk4VlI3MmRVS0t3c2QycDJQdHIyMy1VaXdaOUtTeE5ERGpTWnJiZXJsMm5wMy1DcFk2U3pnVGZjU1BNMHZfVHBSLTlZQ182OGhhRk1lUXF3Y0kxejEzSw?oc=5",
@@ -2196,6 +2174,28 @@
   "tier": "media",
   "published": "Mon, 28 Dec 2026 07:43:18 GMT",
   "found": "2026-12-28T17:59:00+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "eadb419b2e",
+  "title": "From Ebola denial to vaccine myths: Kenya's 2026 health misinformation crisis - Daily Nation",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEFjQmFaLTQ2Y09nemM3S2JyQ0FsQXEydEx2aGRFQkVMRFdKUlpNMlNmLXlzeW94NzBXQ3daVG1RUXB6Q2JramNTWWcwb1J0bTJ4LVdCS045Wnd4SHRwMXBIMW52WThsRHFxT05CWDVVWXN1bU43MnJpSUthaGZvQmZ3SDJqNE1mUmQtR2ZIM2pDZkVHS0ZIZjlXTjdvZXcwTXNJS21wdmpYem02WkNEdU1sRHhjUkJ2Y3VEYQ?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Tue, 29 Dec 2026 03:00:00 GMT",
+  "found": "2026-12-29T08:41:54+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "bd680e0a22",
+  "title": "Beyond Ebola: Kenya on alert as MERS cases emerge in China - The Standard",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGlaT2YxZkNzWjFJcmt0M2N3QXMwU05Fc1QzSWtwQUtLdHFoSXpsX1kxaUpUZ1Buam56ZEdqQ3BFdDBERkZNclZZVkZVYktVTThlTjQyQ2lHc29naFlXbWNRSHZUcVlBMWhmQ1NHVUdIVlZpa2VJWVVkd3Vsb2lDZEVZUjQ3aUhzMTE1MDlzZzdYODR3VW9xVEZ1dDh2dDBmUEVsNmFSaXhSVnZlMjNsSDFaZkNnb1pR?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Tue, 29 Dec 2026 03:00:00 GMT",
+  "found": "2026-12-29T08:41:54+00:00",
   "kenya": true,
   "auto_skip": ""
  }
