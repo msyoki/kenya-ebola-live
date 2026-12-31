@@ -1,16 +1,5 @@
 [
  {
-  "id": "1b04656a74",
-  "title": "Kenya declares end of Ebola outbreak after 42 days without a new infection - Global News",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0l5NWRqME5kVEw2QThoeE84WWpkQnhYbzA3cXlnWV9BR1RZRmVVTmk2OUFRQVEtakNHbS1LWjU2SGVEYzZxaWFkckQ2V2NiaEF0NW9Xemdqd0piN3VpRENCMWxUa2I1RlJQT3lvNUdnQjg0Nm5NM0E1REFfWjBXdGx5MVhneTRQNnFmbG90VmVpSjFjOTlVR3ZCeTdpVHZrN3JNXzRGQzZTOVJEbGFDSlJB?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 17:30:00 GMT",
-  "found": "2026-12-23T18:00:22+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "83417d9cbb",
   "title": "Kenya declares Ebola outbreak over as Congo's deadly epidemic continues - USA Today",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1JsRmI4VzRMYTZxd1RYN3lFTjNsYUtfczdTMG1QNGJsLTBndzR1c2tfeWlPUG9NU0xMLWE3aDJ2T3FONmxQSnFiQzJUWkFYN0hPcktGbm5VQ0NNMW9QbUduWW1BNGNyLWtJRExYMFRkLWRYbHZ3SnM4WFdEaF9BaEdZenRWeFJjNmZjRkVSTFpLTE5oNG1sYlRJT21peWx5aGF2OEJn?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Wed, 30 Dec 2026 21:00:19 GMT",
   "found": "2026-12-30T23:13:25+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "5f679ce1f3",
+  "title": "Relief For Kenyan Travellers And Workers As Kuwait Lifts Ebola Restrictions - Parents Africa",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRmRTRXhGeUpuY041azI5RTNIV3ZOMVUxRVdvTXJkcmNZRFgyNUhyVUxkT2FWQmVwUVZrQWlCenVmNjhqeHRKUnNGYnZBN1RLb1pKTzZkMDI0OHNjaFB2NnRUTDRTMzJZU1paNWhHWXJUV28wZXR3QmFPa3h2WjBhQVdlMUhnbzlUSzRpTjIxY1dJSElQMGJaMlQzS1V1MlIzVVFJdg?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Wed, 30 Dec 2026 10:52:17 GMT",
+  "found": "2026-12-31T04:09:56+00:00",
   "kenya": true,
   "auto_skip": ""
  }
