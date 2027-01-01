@@ -1,27 +1,5 @@
 [
  {
-  "id": "5042a2a207",
-  "title": "Kenya declared Ebola-free after 42 days with no new infections - Traverse City Record-Eagle",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTlVZMkNneVRFYkY2LUUwcEs5TnozQ0ZTVmNBVUV2a1Rjck1MaUl4djl0Ry14bGhrRjRoVmZVLUhKcEE0ajA1ZzdORFY2a1ZGei1keE9ncWNualV3bThmbFJ4WU8yZWt4QXRnMi1DT2hfV1RuTktZU2U3S0NYSGpSRnRvNzdrM0JzYnUxYWJYb0hIOFdJcXNqenpKbDY3NXhpeENWY3ozZ211dzdGTkVmY1VNcWpNTld5WjB3Q1REbzNScnpBYUU1RXl2dW41b3JVN2hjY0htVWd0TFJlMHhFUW96X0N4bWZuNTJkNEFBNA?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 09:41:48 GMT",
-  "found": "2026-12-23T18:00:22+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
-  "id": "8aaffedf04",
-  "title": "Kenya declares end to Ebola outbreak - Modern Ghana",
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhZGVzRmtYSmd2Z2U3d3gxa1E1ay15cGFMQWpkT3lEZ2l4aWJfd01LUDVsNFNLazdaSmltbHdSU0gwdHNsclVxZjhIWlpDSXZ0RzNQOTZzY0VhQlNUYVM40gFcQVVfeXFMTnM4MGo4TmduenNoalJXS0ZXdXduSm1Bd2NZNE1HQzlLWEZZdVFqNHUyV25XUU5yQmVZNWo0Z3ZDbW03RmI4TFV2Skk4LTBjQnJORWg2SXd6bEdkT0U?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 15:00:00 GMT",
-  "found": "2026-12-23T18:00:22+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "512cc71dfa",
   "title": "Kenya declared Ebola-free after 42 days with no new infections - Yahoo News Canada",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzRl9ZSHZMa2c5TG9HNnVyVFUwem9OQWUwMUxESndrWjNKR3d5dENGeURVeTBNLUZ1U0E3ZFlhNzBCUVc5NmEwWkprUTEwWXota0dfdW1YTGZXNW1NNmJBYlNKM2daQUZlMFRnWjRJUTVBaEFJVkktUQ?oc=5",
@@ -2196,6 +2174,28 @@
   "tier": "media",
   "published": "Thu, 31 Dec 2026 15:16:05 GMT",
   "found": "2027-01-01T08:44:14+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "b63370efbc",
+  "title": "Kenya races to trace all contacts after first Ebola death, WHO official says - Welcome to the United Nations",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUZtTExsaWRrb25xbmFQaWtmNU52aXJWLXF2cXZ3Q2gtWFlOQnpzcU1HVVZWN0Z3YnhVZWh5bXJpSElnVlZuUmZuS0JBMjFZWFVEOUdDNFMyeUttbU5wUWhuenI0cGs4V3ZnZUsySWoyMWxPb2swS1l1R05iTmdqYnNWLVg4TzVScF9jSndQUTV4Rnh5d1hNMzN4aFRPVTV6ZURxMlJVcmVsbWs?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Fri, 01 Jan 2027 12:27:35 GMT",
+  "found": "2027-01-01T16:58:34+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "b64d3767d9",
+  "title": "Watch: Kuwait lifts Ebola travel restrictions on Kenyans - NewsGhana",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNndqTldyOEdNWmM2VzNHcF9POTk2VUhYZE5HaU1aMm5BVEF4ZWdYUC1rQkJYd0tTVWQ5RzFibGlrdW05RVpiTkstMUZZQU5RdzYxQTVFdFA3ZHp1azNxRnJSaE5WUmdEdnp0V2k4Z2h0WlJnWFZ5VDM0TV9BUGttQVhjNUlFel9fUy1SODlXNXdsQQ?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Fri, 01 Jan 2027 11:11:04 GMT",
+  "found": "2027-01-01T16:58:34+00:00",
   "kenya": true,
   "auto_skip": ""
  }
