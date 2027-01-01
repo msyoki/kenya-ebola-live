@@ -1,16 +1,5 @@
 [
  {
-  "id": "3c47d8f3d0",
-  "title": "Kenya calls for lifting of Ebola-related travel restrictions - Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lYmhRS2FVNlFwMTYyYWM5TlAzUjRqVldIaWs4eXhGYUEwSTRoOUtzbXZyZWZWazJqMThVTG9HVGt5WnBXMEFLYkZuWHdMSHVqOXRZWGh4OHRvdThqaVUxdmNMNjV6eU0?oc=5",
-  "source": "News search: Ebola Kenya",
-  "tier": "media",
-  "published": "Wed, 23 Dec 2026 12:11:11 GMT",
-  "found": "2026-12-23T18:00:22+00:00",
-  "kenya": true,
-  "auto_skip": ""
- },
- {
   "id": "6c4f0304f3",
   "title": "Kenya declares Ebola outbreak over after 42 days without new cases - The Peninsula Qatar",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWl4Zl8xRHViS1ZFY1pXR2NVV01TMUJvNTE1b3M3S2E5NkpNN1NxYnpxR0pzVUp0VDkyV0Jid3F0bGYxQ1VuUGxsaHE3QzAyOE1wNXdkX3VzTWphMkI0MmJlSlZZSm93YVBtdW51Z2YydmkwQW13RFhVd25wSHZoNGV1VjRlWTRKNHhNamdaNE1tNTQ2T3hxRktMSE4yRmFIR1Rha2E5ZjFPaEtmTVFHVU9pVWFzUQ?oc=5",
@@ -2196,6 +2185,17 @@
   "tier": "media",
   "published": "Thu, 31 Dec 2026 11:02:25 GMT",
   "found": "2026-12-31T12:33:46+00:00",
+  "kenya": true,
+  "auto_skip": ""
+ },
+ {
+  "id": "6486d64254",
+  "title": "Kuwait lifts Ebola travel restrictions on Kenya - Mjengo Hub",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDdQV0xoT0FKSWVVSWExQ2FSeUFIT3lWV1FqQWxZamZTbkVTeDVCbmJkbmxyQkw3X1NHTmtYb3A0eVNQdU9MRmJDdWZ0UVVaUTh2LUt1MXdpRlRYNEFMNFBfNjRzTGIxakNxTkZJeTMtY2ZDY3A5R3FXT3hOUnVJbnItTEtXcU01YjZmeFN3al8?oc=5",
+  "source": "News search: Ebola Kenya",
+  "tier": "media",
+  "published": "Thu, 31 Dec 2026 19:25:45 GMT",
+  "found": "2027-01-01T01:28:39+00:00",
   "kenya": true,
   "auto_skip": ""
  }
